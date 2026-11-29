@@ -58,7 +58,7 @@ p { margin: 0; }
 /* Topo */
 .topo { position: fixed; top: 0; left: 0; right: 0; z-index: 50; transition: background-color .35s ease, box-shadow .35s ease; }
 .topo.rolou { background: rgba(248, 242, 234, .94); backdrop-filter: saturate(1.2) blur(10px); -webkit-backdrop-filter: saturate(1.2) blur(10px); box-shadow: 0 1px 0 var(--linha); }
-.topo__inner { max-width: 1200px; margin: 0 auto; padding: 14px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.topo__inner { max-width: 1400px; margin: 0 auto; padding: 14px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .marca { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--texto); }
 .marca:hover { color: var(--texto); }
 .marca__logo { width: 58px; height: auto; }
@@ -87,7 +87,7 @@ p { margin: 0; }
 
 /* Hero */
 .hero { background: var(--areia); padding-top: 96px; overflow: hidden; }
-.hero__grade { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 24px; }
+.hero__grade { max-width: 1400px; padding-left: 40px; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 24px; }
 .hero__texto { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px; padding: 40px 0 96px; }
 .selo { align-self: flex-start; font-size: 14px; font-weight: 600; color: var(--caramelo); background: var(--creme); padding: 8px 16px; border-radius: 999px; }
 .hero h1 { font-size: clamp(46px, 6.2vw, 82px); line-height: .98; letter-spacing: -.015em; }
