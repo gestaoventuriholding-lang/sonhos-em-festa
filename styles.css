@@ -461,4 +461,4 @@ p { margin: 0; }
 
 /* Foto mais baixa e luz na base */
 @media (min-width: 901px) { .hero__sandra { margin-top: 25px; } }
-.hero__visual::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 140%; height: 260px; transform: translateX(-50%); pointer-events: none; background: radial-gradient(ellipse 46% 22% at 50% 100%, rgba(255, 253, 249, .95), transparent 100%), radial-gradient(ellipse 50% 100% at 50% 100%, rgba(248, 236, 214, .92) 0%, rgba(227, 197, 144, .6) 34%, rgba(227, 197, 144, .18) 66%, transparent 100%); }
+.hero__visual::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 120%; height: 170px; transform: translateX(-50%); pointer-events: none; background: radial-gradient(ellipse 46% 22% at 50% 100%, rgba(255, 253, 249, .55), transparent 100%), radial-gradient(ellipse 50% 100% at 50% 100%, rgba(248, 236, 214, .6) 0%, rgba(227, 197, 144, .32) 34%, rgba(227, 197, 144, .08) 66%, transparent 100%); }
