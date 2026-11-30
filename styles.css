@@ -277,5 +277,8 @@ p { margin: 0; }
   .revelar { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
 }
-@media (min-width: 901px) { .hero__grade { padding-left: 40px; } }
-@media (min-width: 901px) { .hero { min-height: max(100vh, 860px); display: flex; flex-direction: column; justify-content: flex-end; } }
+@media (min-width: 901px) {
+  .topo__inner, .hero__grade { max-width: none; padding-left: clamp(32px, 4vw, 80px); padding-right: clamp(32px, 4vw, 80px); }
+  .hero__texto { align-self: flex-start; padding-top: 32px; }
+  .hero__visual, .hero__sandra { height: clamp(640px, calc(100vh - 96px), 880px); }
+}
