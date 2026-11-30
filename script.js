@@ -49,7 +49,7 @@
     const passo = agora => {
       const t = Math.min((agora - inicio) / duracao, 1);
       const suave = 1 - Math.pow(1 - t, 3);
-      el.innerHTML = formatar(Math.round(alvo * suave)) + (alvo < 100 ? ' ' : '') + sufixo;
+      el.innerHTML = formatar(Math.round(alvo * suave)) + sufixo;
       if (t < 1) requestAnimationFrame(passo);
     };
     requestAnimationFrame(passo);
@@ -109,3 +109,13 @@
   addEventListener('resize', quadro);
   quadro();
 })();
+
+/* ===== Setas dos carrosséis ===== */
+document.querySelectorAll('[data-rolar]').forEach(botao => {
+  botao.addEventListener('click', () => {
+    const trilho = document.getElementById(botao.dataset.rolar);
+    const passo = trilho.firstElementChild.getBoundingClientRect().width + 18;
+    trilho.scrollBy({ left: passo * Number(botao.dataset.dir), behavior: 'smooth' });
+  });
+});
+
