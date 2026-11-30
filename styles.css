@@ -23,7 +23,7 @@ body { margin: 0; background: var(--creme); color: var(--texto); font-family: va
 img { max-width: 100%; display: block; }
 a { color: var(--caramelo); }
 a:hover { color: var(--cacau); }
-h1, h2, h3 { font-family: var(--serif); font-weight: 500; margin: 0; line-height: 1.05; letter-spacing: -.01em; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; margin: 0; line-height: 1.05; letter-spacing: -.01em; text-wrap: balance; }
 h1 em, h2 em, h3 em { color: var(--caramelo); }
 p { margin: 0; }
 .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 32px; }
@@ -282,7 +282,14 @@ p { margin: 0; }
 @media (min-width: 901px) {
   .topo__inner, .hero__grade { max-width: none; padding-left: clamp(32px, 4vw, 80px); padding-right: clamp(32px, 4vw, 80px); }
   .hero__texto { align-self: stretch; padding: 24px 0 40px; }
-  .etiquetas { margin-top: auto; }
+  .selo, .etiquetas { margin-top: auto; }
+  .hero h1 { font-size: clamp(56px, min(5.4vw, 11vh), 104px); }
+  .hero__sub { font-size: 21px; max-width: 540px; }
+  .celebrante-bloco { padding-top: 112px; }
+  .celebrante__texto { justify-content: center; }
+  .celebrante__foto { height: 580px; }
   .hero__visual, .hero__sandra { height: clamp(540px, calc(100vh - 166px), 820px); }
   .servicos { padding-top: 80px; }
 }
+@media (max-width: 900px) { .celebrante-bloco { padding-top: 72px; } }
+@media (max-width: 640px) { .servico { height: 300px; } }
