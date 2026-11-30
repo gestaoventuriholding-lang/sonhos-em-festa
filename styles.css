@@ -453,3 +453,8 @@ p { margin: 0; }
   .celebrante__texto p:not(.rotulo) { max-width: 600px; font-size: 19px; }
   .contato { padding: 80px; gap: 80px; }
 }
+
+/* Foto maior na primeira tela */
+@media (min-width: 901px) {
+  .hero__sandra { height: calc(clamp(540px, calc(100vh - 182px), 820px) + 105px); max-width: none; margin-top: -30px; align-self: flex-start; }
+}
