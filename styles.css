@@ -279,6 +279,7 @@ p { margin: 0; }
 }
 @media (min-width: 901px) {
   .topo__inner, .hero__grade { max-width: none; padding-left: clamp(32px, 4vw, 80px); padding-right: clamp(32px, 4vw, 80px); }
-  .hero__texto { align-self: flex-start; padding-top: 32px; }
-  .hero__visual, .hero__sandra { height: clamp(640px, calc(100vh - 96px), 880px); }
+  .hero__texto { align-self: flex-start; padding: 24px 0 40px; }
+  .hero__visual, .hero__sandra { height: clamp(520px, calc(100vh - 280px), 680px); }
+  .servicos { padding-top: 48px; }
 }
