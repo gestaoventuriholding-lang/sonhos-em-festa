@@ -93,8 +93,10 @@ p { margin: 0; }
 .hero h1 { font-size: clamp(46px, 6.2vw, 82px); line-height: .98; letter-spacing: -.015em; }
 .hero__sub { font-size: 19px; color: var(--texto-2); max-width: 470px; }
 .acoes { display: flex; flex-wrap: wrap; gap: 12px; }
-.etiquetas { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.etiquetas li { font-size: 14px; color: #4A3A2C; border: 1px solid #D6C1A6; padding: 6px 14px; border-radius: 999px; }
+.etiquetas { list-style: none; width: 100%; max-width: 520px; margin: 8px 0 0; padding: 18px 0 0; border-top: 1px solid var(--linha); display: flex; flex-wrap: wrap; row-gap: 4px; }
+.etiquetas li { display: flex; align-items: center; font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 20px; color: var(--texto-2); }
+.etiquetas li:not(:last-child)::after { content: ""; width: 5px; height: 5px; margin: 0 16px; background: var(--ouro); transform: rotate(45deg); }
+@media (max-width: 400px) { .etiquetas li { font-size: 18px; } .etiquetas li:not(:last-child)::after { margin: 0 10px; } }
 .hero__visual { flex: 1 1 420px; min-width: 0; position: relative; height: 640px; display: flex; justify-content: center; }
 .hero__circulo { position: absolute; bottom: -120px; left: 50%; width: 560px; height: 560px; margin-left: -280px; border-radius: 50%; background: var(--creme); }
 .hero__arco { position: absolute; left: 50%; border-radius: 50%; border: 1.5px solid var(--ouro); animation: girar 90s linear infinite; }
