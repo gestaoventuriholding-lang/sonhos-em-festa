@@ -73,7 +73,7 @@ Título de seção usa `.titulo-secao`: texto embaixo do título, alinhado à es
 
 Títulos sem ponto final (interrogação permanece). Botões com cantos de `--raio-botao`, sem pílula nem disco na seta: `.btn--claro` sobre escuro, `.btn--cheio` e contornos sobre claro. Usam as variantes `.btn` de `src/App.css` e ícones de `Icone.tsx`; não usar caractere de texto como ícone.
 
-Cartões com foto usam `.cartao`: sem cor até o hover ou foco (colorida no toque), zoom, seta que gira quando há link e `TituloRolante`. Modelo escolhido pelo usuário; não colocar botão dentro deles.
+Cartões com foto usam `.cartao`: sem cor até o hover ou foco só em aparelho com mouse (sempre colorida no celular e tablet), zoom, seta que gira quando há link e `TituloRolante`. Modelo escolhido pelo usuário; não colocar botão dentro deles.
 
 Foto nova: guardar o original em `public/assets/`, gerar as versões WebP em `public/assets/web/` (`nome-largura.webp`, sem ampliar) e registrar em `src/imagens.ts`.
 
