@@ -4,6 +4,7 @@ export function Chamada() {
   return (
     <section className="chamada" aria-labelledby="chamada-titulo">
       <div className="container revelar">
+        <p className="rotulo">No dia da festa</p>
         <h2 id="chamada-titulo">
           Vocês vivem o momento <span>A gente cuida do resto</span>
         </h2>

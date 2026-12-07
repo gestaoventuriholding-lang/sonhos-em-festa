@@ -16,7 +16,7 @@ export function Sobre() {
         <img {...imagem('sandra', '(max-width: 900px) 90vw, 36vw')} alt="Sandra Cássia, cerimonialista e celebrante" loading="lazy" />
       </figure>
       <div className="sobre__texto revelar" style={atraso(1)}>
-        <p className="rotulo">Quem cuida do seu evento</p>
+        <p className="rotulo">A cerimonialista</p>
         <h2>
           Sandra <em>Cássia</em>
         </h2>

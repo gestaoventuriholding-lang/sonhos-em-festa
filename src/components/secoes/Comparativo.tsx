@@ -6,6 +6,7 @@ export function Comparativo() {
     <section className="comparativo">
       <div className="container comparativo__inner">
         <div className="titulo-secao revelar">
+          <p className="rotulo">Com assessoria</p>
           <h2>
             Do corre-corre da organização <em>para um dia leve</em>
           </h2>

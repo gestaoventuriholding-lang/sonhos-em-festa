@@ -8,6 +8,7 @@ export function Servicos() {
   return (
     <section className="servicos container" id="servicos">
       <div className="titulo-secao revelar">
+        <p className="rotulo">Serviços</p>
         <h2>
           Para cada celebração, <em>um jeito de cuidar</em>
         </h2>
@@ -32,7 +33,6 @@ export function Servicos() {
           </article>
         ))}
       </div>
-      <p className="nota revelar">Todos os serviços podem incluir a decoração do evento.</p>
     </section>
   )
 }

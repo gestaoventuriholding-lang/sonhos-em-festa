@@ -1,4 +1,9 @@
 :root {
+  /* fundos que alternam entre as secoes */
+  --fundo-claro: #FBF8F3;
+  --fundo-marrom: #E6D5C0;
+  --fundo-cinza: #DEDAD5;
+  --caramelo-escuro: #6B4A29; /* texto pequeno sobre os fundos mais fortes */
   --creme: #F8F2EA;
   --areia: #EFE3D3;
   --nude: #E2CDB2;

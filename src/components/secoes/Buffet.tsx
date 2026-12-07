@@ -13,6 +13,7 @@ export function Buffet() {
   return (
     <section className="buffet container" id="buffet" aria-labelledby="buffet-titulo">
       <div className="titulo-secao revelar">
+        <p className="rotulo">Gastronomia</p>
         <h2 id="buffet-titulo">
           JB Buffet <em>Sonhos em Festas</em>
         </h2>

@@ -1,5 +1,8 @@
-.rotulo { font-size: 14px; font-weight: 600; color: var(--caramelo); margin-bottom: 14px; }
-.rotulo--ouro { color: var(--ouro-claro); }
+/* Rotulo acima dos titulos: traco e caixa alta */
+.rotulo { display: flex; align-items: center; gap: 14px; margin: 0; font-size: 13px; font-weight: 700; line-height: 1.5; letter-spacing: .16em; text-transform: uppercase; color: var(--caramelo-escuro); }
+.rotulo::before { content: ""; flex: 0 0 44px; height: 2px; background: currentColor; }
+.hero .rotulo, .chamada .rotulo, .celebrante .rotulo, .contato .rotulo { color: var(--ouro-claro); }
+@media (max-width: 640px) { .rotulo { gap: 10px; font-size: 12px; letter-spacing: .12em; } .rotulo::before { flex-basis: 28px; } }
 
 /* Botões: cantos suaves, lisos e discretos, iguais em todo o site */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 12px 28px; border: 1.5px solid transparent; border-radius: var(--raio-botao); font-family: var(--sans); font-size: 16px; font-weight: 600; line-height: 1.2; text-decoration: none; cursor: pointer; transition: transform .25s var(--curva), background-color .25s ease, border-color .25s ease, color .25s ease; }
@@ -61,7 +64,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
 .hero { background: var(--areia); padding-top: 96px; overflow: hidden; }
 .hero__grade { max-width: 1400px; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 24px; }
 .hero__texto { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px; padding: 40px 0 96px; }
-.selo { align-self: flex-start; font-size: 14px; font-weight: 600; color: var(--caramelo); background: var(--creme); padding: 8px 16px; border-radius: 999px; }
 .hero h1 { font-size: clamp(40px, 4.6vw, 66px); line-height: .98; letter-spacing: -.015em; }
 .hero__sub { font-size: 19px; color: var(--texto-2); max-width: 470px; }
 .acoes { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -80,10 +82,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
 }
 
 /* Serviços */
-.nota { text-align: center; color: var(--texto-2); margin-top: 32px; }
 
 /* Comparativo */
-.comparativo { background: var(--areia); }
 .comparativo__inner { max-width: 1200px; padding-top: 112px; padding-bottom: 112px; }
 .mudancas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .mudancas li { display: flex; flex-direction: column; gap: 18px; padding: 28px 24px; border-radius: 22px; background: var(--branco); box-shadow: 0 20px 40px -32px rgba(74, 54, 39, .6); }
@@ -100,7 +100,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
 .sobre__foto::before { content: ""; position: absolute; inset: 0; border-radius: 240px 240px 32px 32px; border: 1.5px solid var(--ouro); }
 .sobre__foto img { position: relative; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 15%; border-radius: 220px 220px 24px 24px; }
 .sobre__texto { flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
-.sobre__texto .rotulo { margin: 0; }
 .sobre__texto h2 { font-size: clamp(40px, 4.6vw, 60px); line-height: 1; }
 .sobre__texto p:not(.rotulo) { color: var(--texto-2); max-width: 560px; }
 .redes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
@@ -118,7 +117,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
 /* Celebrante */
 .celebrante { background: var(--cacau); color: var(--creme); border-radius: 36px; overflow: hidden; display: flex; flex-wrap: wrap; }
 .celebrante__texto { position: relative; text-decoration: none; color: inherit; flex: 1 1 480px; min-width: 0; padding: 72px 56px; display: flex; flex-direction: column; gap: 22px; }
-.celebrante__texto .rotulo { margin: 0; }
 .celebrante h2 { font-size: clamp(30px, 3.3vw, 44px); }
 .celebrante h2 em { color: var(--ouro-claro); }
 .celebrante__texto p:not(.rotulo) { color: var(--texto-claro); max-width: 480px; }
@@ -130,7 +128,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
 .galeria { padding-top: 112px; padding-bottom: 112px; }
 
 /* Depoimentos */
-.depoimentos { background: var(--areia); padding: 112px 0; }
+.depoimentos { padding: 112px 0; }
 .depo { margin: 0; background: var(--branco); border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 20px; position: relative; }
 .depo::before { content: "“"; font-family: var(--serif); font-size: 80px; line-height: .6; color: var(--ouro); height: 30px; }
 .depo blockquote { margin: 0; font-size: 18px; line-height: 1.65; }
@@ -199,7 +197,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
 @media (min-width: 901px) {
   .topo__inner, .hero__grade { max-width: none; padding-left: clamp(32px, 4vw, 80px); padding-right: clamp(32px, 4vw, 80px); }
   .hero__texto { align-self: stretch; padding: 24px 0 40px; }
-  .selo, .etiquetas { margin-top: auto; }
+  .hero .rotulo, .etiquetas { margin-top: auto; }
   .hero__sub { font-size: 21px; max-width: 540px; }
   .celebrante-bloco { padding-top: 112px; }
   .celebrante__texto { justify-content: center; }
@@ -220,7 +218,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
 .hero h1 { color: var(--branco); }
 .hero h1 em { color: var(--ouro-claro); }
 .hero__sub { color: #F3E7D7; }
-.hero .selo { color: var(--branco); background: rgba(255, 253, 249, .12); border: 1px solid rgba(255, 253, 249, .28); }
 .hero .btn--contorno { border-color: rgba(255, 253, 249, .55); color: var(--branco); }
 .hero .btn--contorno:hover { background: var(--branco); color: var(--cacau); }
 .hero .etiquetas { border-top-color: rgba(255, 253, 249, .22); }
@@ -271,14 +268,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
 @media (max-width: 560px) { .passos__grade { grid-template-columns: 1fr; } .passos__icone { margin-bottom: 18px; } }
 
 /* Mesmo padrão nas demais seções */
-.sobre .rotulo, .celebrante .rotulo { align-self: flex-start; padding: 6px 14px; border: 1px solid var(--linha); border-radius: 999px; }
 
 
 .depo, .depo--escuro { background: var(--branco); color: var(--texto); border: 1px solid #EADCC9; border-radius: 22px; box-shadow: 0 20px 40px -32px rgba(74, 54, 39, .6); }
 .depo figcaption, .depo--escuro figcaption { color: var(--caramelo); border-top: 1px solid var(--linha); padding-top: 16px; }
 
 .celebrante { background: linear-gradient(110deg, #3B2B1F 0%, #6B4A2C 70%, #8F6B45 100%); border-radius: 28px; }
-.celebrante .rotulo { color: var(--branco); border-color: rgba(255, 253, 249, .28); }
 .contato__info .btn--claro { align-self: flex-start; }
 
 .contato { background: radial-gradient(60% 90% at 85% 20%, rgba(227, 197, 144, .35), transparent 70%), linear-gradient(110deg, #3B2B1F 0%, #6B4A2C 52%, #9A734A 100%); border-radius: 28px; align-items: center; }
@@ -320,8 +315,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
 .galeria__acoes { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-top: 24px; }
 .galeria__acoes .setas { margin: 0; }
 
-.depoimentos { background: var(--branco); }
-.depo, .depo--escuro { background: var(--creme); box-shadow: none; }
+.depo, .depo--escuro { background: var(--branco); box-shadow: none; }
 
 /* Chamada central */
 .chamada { padding: 120px 0; text-align: center; color: var(--branco); background: radial-gradient(50% 90% at 50% 0%, rgba(227, 197, 144, .35), transparent 70%), linear-gradient(120deg, #4A3523 0%, #7A5632 55%, #9A734A 100%); }
@@ -463,3 +457,17 @@ a.cartao__corpo { background: linear-gradient(to bottom, rgba(35, 25, 17, .55), 
 .buffet__fotos img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 80%; border-radius: 22px; }
 @media (max-width: 900px) { .buffet { grid-template-columns: 1fr; gap: 32px; padding-bottom: 72px; } .buffet__fotos { gap: 12px; } }
 @media (max-width: 380px) { .buffet .btn { padding-inline: 16px; font-size: 15px; } }
+
+/* Fundos por secao: marrom, claro e cinza, alternados. O border-image leva a cor
+   ate as bordas da tela mesmo nas secoes limitadas pelo .container. */
+.numeros, .depoimentos, .comparativo { --fundo: var(--fundo-marrom); }
+.servicos, .passos, .galeria, .buffet, .faq { --fundo: var(--fundo-claro); }
+.sobre, .celebrante-bloco, .contato-bloco { --fundo: var(--fundo-cinza); }
+.numeros, .depoimentos, .comparativo, .servicos, .passos, .galeria, .buffet, .faq, .sobre, .celebrante-bloco, .contato-bloco {
+  background: var(--fundo);
+  border-image: conic-gradient(var(--fundo) 0 0) fill 0 // 0 100vmax;
+}
+/* secoes que dependiam do vizinho para ter respiro */
+.numeros { padding-bottom: 80px; }
+.buffet, .contato-bloco { padding-top: 112px; }
+@media (max-width: 900px) { .numeros { padding-bottom: 56px; } .buffet, .contato-bloco { padding-top: 72px; } }

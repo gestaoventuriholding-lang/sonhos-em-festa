@@ -7,7 +7,7 @@ export function Celebrante() {
       <div className="celebrante cartao revelar">
         <a href="#contato" className="celebrante__texto">
           <Seta />
-          <p className="rotulo rotulo--ouro">Celebrante</p>
+          <p className="rotulo">Celebrante</p>
           <h2>
             A cerimônia conduzida por quem <em>conhece a história de vocês</em>
           </h2>
