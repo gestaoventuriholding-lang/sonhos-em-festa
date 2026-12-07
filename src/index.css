@@ -11,8 +11,8 @@
   --texto: #2E241C;
   --texto-2: #5B4A3B;
   --texto-claro: #E7DACB;
-  --serif: 'Cormorant Garamond', Georgia, serif;
-  --sans: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+  --serif: 'Lora Variable', Georgia, serif;
+  --sans: 'Nunito Sans Variable', 'Helvetica Neue', Arial, sans-serif;
   --sombra: 0 24px 48px -26px rgba(74, 54, 39, .55);
   --curva: cubic-bezier(.2, .7, .2, 1);
 }

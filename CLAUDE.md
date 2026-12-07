@@ -11,7 +11,7 @@ Este repositório é **público**: não escrever aqui caminho de máquina, dado 
 |---|---|
 | Base | React 19 + TypeScript 6 + Vite 8, estática, sem backend nem banco |
 | Estilo | CSS puro com variáveis: `src/index.css` (tokens e base), `src/App.css` (componentes). Sem Tailwind, sem CSS-in-JS |
-| Dependências de execução | Somente `react` e `react-dom`. Outra dependência: perguntar antes |
+| Dependências de execução | `react`, `react-dom` e as fontes `@fontsource-variable/*`. Outra dependência: perguntar antes |
 | Qualidade | `oxlint`, `vitest`, CI em PR para `main` |
 | Hospedagem | Vercel (`vercel.json`), `https://sonhos-em-festa-chi.vercel.app` |
 | Node | versão em `.nvmrc` |
@@ -59,7 +59,10 @@ Tokens em `src/index.css`. Reutilizar; não criar cor, raio ou sombra solta.
 | `--caramelo` | `#8A6239` | Cor principal: links, destaques |
 | `--ouro` / `--ouro-claro` | `#C9A46A` / `#E3C590` | Detalhes; `ouro-claro` para texto sobre escuro |
 | `--cacau` | `#2E241C` | Texto e fundos escuros |
-| `--serif` / `--sans` | Cormorant Garamond / Source Sans 3 | Títulos / corpo |
+| `--serif` / `--sans` | Lora / Nunito Sans | Títulos / corpo |
+| `--serif` / `--sans` dentro de `.sobre` | Cormorant Garamond / Source Sans 3 | Só a seção Sobre, sem itálico e título em 600 (escolha do cliente) |
+
+Fontes hospedadas no próprio site (importadas em `src/main.tsx`); não voltar ao Google Fonts. Depoimentos em `--sans`, sem itálico.
 
 Antes de criar ou alterar algo visual, carregar a skill `design-10-detalhes`, se disponível. Este arquivo e os tokens vencem a skill.
 
@@ -81,4 +84,3 @@ Antes de criar ou alterar algo visual, carregar a skill `design-10-detalhes`, se
 
 - Rolagem dos carrosséis ignora `prefers-reduced-motion`.
 - Se o navegador bloquear a nova aba, o formulário não mostra link alternativo.
-- Fontes vêm do Google Fonts (não auto-hospedadas).
