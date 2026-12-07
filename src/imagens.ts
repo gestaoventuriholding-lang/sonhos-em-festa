@@ -13,6 +13,7 @@ export const imagens = {
   hero: [1600, 900, [480, 800, 1200, 1600]],
   sandra: [1024, 1536, [480, 800, 1024]],
   'sandra-recorte': [338, 900, [338]],
+  'sandra-retrato': [1200, 1600, [480, 800, 1200]],
   'logo-transparente': [560, 532, [280, 420]],
   'buffet-frios': [920, 1600, [480, 800, 920]],
   'buffet-mesa': [925, 1600, [480, 800, 925]],
