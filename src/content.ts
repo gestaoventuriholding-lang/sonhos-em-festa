@@ -62,6 +62,9 @@ export const depoimentos: { texto: string; autor: string; escuro?: boolean; comp
 ]
 
 export const fotos: { src: NomeDeImagem; alt: string; titulo: string; legenda: string }[] = [
+  { src: 'sandra-mesa-azul', alt: 'Sandra Cássia ao lado de uma mesa de doces em azul e branco, com bolo e painel de madeira com folhagem', titulo: 'Azul e branco', legenda: 'A Sandra com a mesa pronta' },
+  { src: 'mesa-lilas', alt: 'Mesa de 15 anos em tons de lilás, com arranjos em vasos de cristal, bolo e doces', titulo: 'Tons de lilás', legenda: 'Mesa de 15 anos' },
+  { src: 'mesa-flores-suspensas', alt: 'Mesa com bolo de cinco andares, arranjos em vasos de cristal e flores suspensas', titulo: 'Flores no alto', legenda: 'Bolo, arranjos e doces' },
   { src: 'mesa-madeira', alt: 'Mesa de doces em madeira com arranjos de flores brancas, cortina de folhagem e luminárias em formato de flor', titulo: 'Mesa de doces', legenda: 'Madeira, folhagem e flores brancas' },
   { src: 'debutante-2', alt: 'Sandra Cássia abraçada à debutante de vestido preto', titulo: '15 anos', legenda: 'A Sandra com a debutante' },
   { src: 'servico-casamento', alt: 'Bolo de casamento branco com folhagem', titulo: 'Bolo', legenda: 'Branco com folhagem' },
