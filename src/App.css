@@ -434,7 +434,8 @@ a.cartao__corpo { background: linear-gradient(to bottom, rgba(35, 25, 17, .55), 
 .rola__letra { display: inline-flex; flex-direction: column; height: 1.25em; line-height: 1.25; overflow: hidden; vertical-align: top; }
 .rola__letra::before, .rola__letra::after { content: attr(data-letra); transition: translate .35s var(--curva) calc(var(--i) * 18ms); }
 .cartao:hover .rola__letra::before, .cartao:hover .rola__letra::after, .cartao:focus-within .rola__letra::before, .cartao:focus-within .rola__letra::after { translate: 0 -100%; }
-@media (hover: hover) {
+/* so com mouse: alguns celulares informam hover, mas o ponteiro deles nao e preciso */
+@media (hover: hover) and (pointer: fine) {
   .cartao img { filter: saturate(0); }
   .cartao:hover img, .cartao:focus-within img { filter: none; scale: 1.1; }
 }
