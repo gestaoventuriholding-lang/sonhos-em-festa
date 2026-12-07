@@ -46,6 +46,8 @@ Este repositório é **público**: não escrever aqui caminho de máquina, dado 
 
 - Os textos curtos de cada seção ficam no próprio componente; listas ficam em `content.ts`.
 - Perguntas frequentes existem em `content.ts` e no JSON-LD do `index.html`. Um teste falha se divergirem.
+- O JB Buffet Sonhos em Festas (marido da Sandra) tem telefone próprio, em `src/whatsapp.ts`.
+- Só entra na galeria foto de evento realizado pela cliente.
 - Telefone aparece em `src/whatsapp.ts` e no JSON-LD. Domínio aparece em `index.html`, `public/robots.txt` e `public/sitemap.xml`.
 - A página é pré-renderizada: nada de `window` ou `document` fora de `useEffect` e de manipuladores de evento.
 - Não inventar depoimento, número, foto ou promessa. O que não veio da cliente não entra.

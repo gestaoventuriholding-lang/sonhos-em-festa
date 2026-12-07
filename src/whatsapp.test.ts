@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { dataDeHoje, montarOrcamento, type PedidoDeOrcamento } from './whatsapp.ts'
+import { LINK_BUFFET, TELEFONE_BUFFET, dataDeHoje, montarOrcamento, type PedidoDeOrcamento } from './whatsapp.ts'
 
 const base = { nome: 'Ana', tipo: 'Casamento', data: '', whatsapp: '', mensagem: '' }
 const HOJE = '2026-12-07'
@@ -65,5 +65,16 @@ describe('montarOrcamento', () => {
     expect(texto).toContain('Data prevista: 09/05/2027.')
     expect(texto).toContain('Meu WhatsApp: (34) 9 9999-9999.')
     expect(texto).toMatch(/\n\n80 convidados & jardim$/)
+  })
+})
+
+describe('buffet', () => {
+  it('linkDoBuffet_telefoneExibido_apontaParaOMesmoNumero', () => {
+    // Arrange
+    const digitos = TELEFONE_BUFFET.replace(/\D/g, '')
+    // Act
+    const link = LINK_BUFFET
+    // Assert
+    expect(link).toBe(`https://wa.me/55${digitos}`)
   })
 })

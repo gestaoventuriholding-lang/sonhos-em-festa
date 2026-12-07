@@ -2,6 +2,7 @@ import { BarraDeProgresso } from './components/BarraDeProgresso.tsx'
 import { Rodape } from './components/Rodape.tsx'
 import { Topo } from './components/Topo.tsx'
 import { WhatsAppFlutuante } from './components/WhatsAppFlutuante.tsx'
+import { Buffet } from './components/secoes/Buffet.tsx'
 import { Celebrante } from './components/secoes/Celebrante.tsx'
 import { Chamada } from './components/secoes/Chamada.tsx'
 import { Comparativo } from './components/secoes/Comparativo.tsx'
@@ -33,6 +34,7 @@ export default function App() {
         <Depoimentos />
         <Galeria />
         <Celebrante />
+        <Buffet />
         <Comparativo />
         <Duvidas />
         <Contato />

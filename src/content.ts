@@ -40,7 +40,21 @@ export const passos = [
   { icone: 'coracao', titulo: 'Aproveitem o dia', texto: 'A equipe cuida dos bastidores e conduz tudo para vocês viverem o momento.' },
 ] as const
 
-export const depoimentos: { texto: string; autor: string; escuro?: boolean }[] = [
+export const depoimentos: { texto: string; autor: string; escuro?: boolean; completo?: string[] }[] = [
+  {
+    // o trecho e copiado do texto completo, sem reescrever (ha teste)
+    texto: 'Estava tudo lindo, tudo perfeito! A comida, a organização, o atendimento e toda a equipe foram maravilhosos. Os funcionários foram extremamente atenciosos e cuidadosos com todos os convidados. Recebemos muitos elogios e não tivemos nenhuma reclamação.',
+    autor: 'Noiva · Casamento',
+    completo: [
+      'Irmã Sandra e irmão João, queremos agradecer de todo o nosso coração por tudo!',
+      'Nosso casamento foi um dia muito especial e abençoado. Não temos palavras para expressar o quanto ficamos felizes e satisfeitos com tudo! Temos a certeza de que vocês foram anjos que Deus colocou em nosso caminho para fazer parte desse momento tão importante das nossas vidas. Tudo foi preparação de Deus, cada detalhe, cada pessoa e cada cuidado.',
+      'Estava tudo lindo, tudo perfeito! A comida, a organização, o atendimento e toda a equipe foram maravilhosos. Os funcionários foram extremamente atenciosos e cuidadosos com todos os convidados. Recebemos muitos elogios e não tivemos nenhuma reclamação.',
+      'De verdade, não temos palavras para agradecer por tanto carinho, dedicação e cuidado. Só Deus para retribuir tudo o que vocês fizeram por nós!',
+      'Que Deus abençoe grandemente a vida de vocês, sua família e todo o trabalho de vocês. Que Ele continue abrindo portas, prosperando seus caminhos e concedendo muito sucesso. Que nunca faltem bênçãos sobre esse trabalho tão especial.',
+      'Gostamos muito, muito, muito mesmo! Vocês fizeram parte de um dos dias mais felizes da nossa história e sempre teremos muita gratidão por isso.',
+      'Nosso muito obrigada! Que Deus recompense vocês por tudo!',
+    ],
+  },
   { texto: 'Vocês fizeram tudo lindo, exatamente do jeitinho que eu sonhei. Sou muito grata por cada detalhe, pela dedicação e por terem cuidado de tudo com tanto amor. Foi tudo perfeito!', autor: 'Noiva · Casamento' },
   { texto: 'A cerimônia foi linda e emocionante. As palavras da Sandra tocaram meu coração e a organização foi impecável. Mas o que mais me marcou foi o carinho da equipe: o tempo todo perguntando se estávamos bem e se precisávamos de alguma coisa. Obrigada por tornar nosso sonho realidade.', autor: 'Noiva · Cerimônia e celebração', escuro: true },
   { texto: 'Obrigado por todo o cuidado num momento tão especial das nossas vidas. Ficou tudo lindo, e o carinho da equipe fez toda a diferença. Que Deus continue abençoando suas mãos. Indicamos de olhos fechados.', autor: 'Casal atendido', escuro: true },
