@@ -48,6 +48,7 @@ export function Contato() {
     <section className="contato-bloco container" id="contato">
       <div className="contato revelar">
         <div className="contato__info">
+          <p className="rotulo">Orçamento</p>
           <h2>
             Vamos conversar sobre <em>a sua data?</em>
           </h2>

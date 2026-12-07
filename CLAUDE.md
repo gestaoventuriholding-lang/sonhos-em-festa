@@ -46,6 +46,8 @@ Este repositório é **público**: não escrever aqui caminho de máquina, dado 
 
 - Os textos curtos de cada seção ficam no próprio componente; listas ficam em `content.ts`.
 - Perguntas frequentes existem em `content.ts` e no JSON-LD do `index.html`. Um teste falha se divergirem.
+- O JB Buffet Sonhos em Festas (marido da Sandra) tem telefone próprio, em `src/whatsapp.ts`.
+- Só entra na galeria foto de evento realizado pela cliente.
 - Telefone aparece em `src/whatsapp.ts` e no JSON-LD. Domínio aparece em `index.html`, `public/robots.txt` e `public/sitemap.xml`.
 - A página é pré-renderizada: nada de `window` ou `document` fora de `useEffect` e de manipuladores de evento.
 - Não inventar depoimento, número, foto ou promessa. O que não veio da cliente não entra.
@@ -57,12 +59,15 @@ Tokens em `src/index.css`. Reutilizar; não criar cor, raio ou sombra solta.
 | Token | Valor | Uso |
 |---|---|---|
 | `--creme` / `--areia` / `--nude` | `#F8F2EA` / `#EFE3D3` / `#E2CDB2` | Fundos claros |
+| `--fundo-claro` / `--fundo-marrom` / `--fundo-cinza` | `#FBF8F3` / `#E6D5C0` / `#DEDAD5` | Fundo das seções, alternados (escolha do cliente); definidos por seção no fim de `src/App.css` |
 | `--branco` | `#FFFDF9` | Cartões e texto sobre fundo escuro |
 | `--caramelo` | `#8A6239` | Cor principal: links, destaques |
 | `--ouro` / `--ouro-claro` | `#C9A46A` / `#E3C590` | Detalhes; `ouro-claro` para texto sobre escuro |
 | `--cacau` | `#2E241C` | Texto e fundos escuros |
 | `--serif` / `--sans` | Lora / Nunito Sans | Títulos / corpo |
 | `--serif` / `--sans` dentro de `.sobre` | Cormorant Garamond / Source Sans 3 | Só a seção Sobre, sem itálico e título em 600 (escolha do cliente) |
+
+Todo título de seção tem antes um `<p className="rotulo">` (traço e caixa alta, modelo do usuário); não usar pílula.
 
 Título de seção usa `.titulo-secao`: texto embaixo do título, alinhado à esquerda; não voltar às duas colunas.
 

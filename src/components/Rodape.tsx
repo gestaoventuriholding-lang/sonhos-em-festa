@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { instagram } from '../content.ts'
-import { LINK_WHATSAPP, TELEFONE_EXIBIDO } from '../whatsapp.ts'
+import { LINK_BUFFET, LINK_WHATSAPP, TELEFONE_BUFFET, TELEFONE_EXIBIDO } from '../whatsapp.ts'
 import { Icone } from './Icone.tsx'
 import { LinkExterno } from './LinkExterno.tsx'
 import { Seta } from './Seta.tsx'
@@ -40,6 +40,10 @@ export function Rodape() {
             <div>
               <dt>Onde atendemos</dt>
               <dd>Uberlândia, MG, e região</dd>
+            </div>
+            <div>
+              <dt>JB Buffet Sonhos em Festas</dt>
+              <dd><LinkExterno href={LINK_BUFFET}>{TELEFONE_BUFFET}</LinkExterno></dd>
             </div>
             <div>
               <dt>A Sandra no Instagram</dt>

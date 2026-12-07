@@ -11,6 +11,7 @@ export function Galeria() {
   return (
     <section className="galeria container" id="galeria" aria-labelledby="galeria-titulo">
       <div className="titulo-secao revelar">
+        <p className="rotulo">Galeria</p>
         <h2 id="galeria-titulo">
           Celebrações que <em>passaram por aqui</em>
         </h2>

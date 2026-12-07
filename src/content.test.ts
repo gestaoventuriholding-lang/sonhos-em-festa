@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { perguntas } from './content.ts'
+import { depoimentos, perguntas } from './content.ts'
 
 describe('perguntas frequentes', () => {
   it('perguntas_dadosEstruturadosDoIndex_iguaisAoTextoDaPagina', () => {
@@ -15,5 +15,17 @@ describe('perguntas frequentes', () => {
     }))
     // Assert
     expect(doIndex).toEqual(perguntas)
+  })
+})
+
+describe('depoimentos', () => {
+  it('depoimentos_comTextoCompleto_trechoEstaDentroDele', () => {
+    // Arrange
+    const longos = depoimentos.filter((d) => d.completo)
+    // Act
+    const forados = longos.filter((d) => !d.completo!.join(' ').includes(d.texto))
+    // Assert
+    expect(longos.length).toBeGreaterThan(0)
+    expect(forados).toEqual([])
   })
 })

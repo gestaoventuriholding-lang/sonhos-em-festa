@@ -48,6 +48,7 @@ export function Numeros() {
   return (
     <section className="numeros container" aria-labelledby="numeros-titulo">
       <div className="titulo-secao revelar">
+        <p className="rotulo">O que fazemos</p>
         <h2 id="numeros-titulo">
           Cerimonial, decoração <em>e celebrante, juntos</em>
         </h2>

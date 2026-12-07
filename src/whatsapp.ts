@@ -3,6 +3,10 @@ export const NUMERO_WHATSAPP = '5534998880748'
 export const TELEFONE_EXIBIDO = '(34) 99888-0748'
 export const LINK_WHATSAPP = `https://wa.me/${NUMERO_WHATSAPP}`
 
+// JB Buffet Sonhos em Festas: contato proprio
+export const TELEFONE_BUFFET = '(34) 99798-9871'
+export const LINK_BUFFET = 'https://wa.me/5534997989871'
+
 export interface PedidoDeOrcamento {
   nome: string
   tipo: string

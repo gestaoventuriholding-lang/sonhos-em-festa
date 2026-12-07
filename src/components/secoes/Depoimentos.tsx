@@ -9,6 +9,7 @@ export function Depoimentos() {
     <section className="depoimentos" aria-labelledby="dep-titulo">
       <div className="container">
         <div className="titulo-secao revelar">
+          <p className="rotulo">Depoimentos</p>
           <h2 id="dep-titulo">
             Quem celebrou <em>com a gente</em>
           </h2>
@@ -18,6 +19,12 @@ export function Depoimentos() {
           {depoimentos.map((d, i) => (
             <figure key={d.texto} className={d.escuro ? 'depo depo--escuro revelar' : 'depo revelar'} style={atraso(i % 2)}>
               <blockquote>“{d.texto}”</blockquote>
+              {d.completo && (
+                <details className="depo__mais">
+                  <summary>Ler o depoimento completo</summary>
+                  {d.completo.map((paragrafo) => <p key={paragrafo}>{paragrafo}</p>)}
+                </details>
+              )}
               <figcaption>{d.autor}</figcaption>
             </figure>
           ))}

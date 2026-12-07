@@ -8,7 +8,7 @@ export function Hero() {
     <section className="hero" id="inicio">
       <div className="container hero__grade">
         <div className="hero__texto">
-          <p className="selo entra" style={atraso(0)}>Cerimonialista e celebrante em Uberlândia</p>
+          <p className="rotulo entra" style={atraso(0)}>Cerimonialista e celebrante em Uberlândia</p>
           <h1 className="entra" style={atraso(1)}>
             Cada detalhe da sua festa, <em>cuidado de perto</em>
           </h1>
