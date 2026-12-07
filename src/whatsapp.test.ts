@@ -1,34 +1,66 @@
 import { describe, expect, it } from 'vitest'
-import { montarLinkDeOrcamento } from './whatsapp.ts'
+import { dataDeHoje, montarOrcamento, type PedidoDeOrcamento } from './whatsapp.ts'
 
 const base = { nome: 'Ana', tipo: 'Casamento', data: '', whatsapp: '', mensagem: '' }
-const textoDe = (link: string | null) => new URL(link!).searchParams.get('text')
+const HOJE = '2026-12-07'
+const linkDe = (pedido: PedidoDeOrcamento) => {
+  const r = montarOrcamento(pedido, HOJE)
+  return 'link' in r ? r.link : ''
+}
+const textoDe = (pedido: PedidoDeOrcamento) => new URL(linkDe(pedido)).searchParams.get('text')
 
-describe('montarLinkDeOrcamento', () => {
-  it('montarLinkDeOrcamento_nomeSoComEspacos_retornaNull', () => {
+describe('montarOrcamento', () => {
+  it('montarOrcamento_nomeSoComEspacos_erroNoNome', () => {
     // Arrange
     const pedido = { ...base, nome: '   ' }
     // Act
-    const link = montarLinkDeOrcamento(pedido)
+    const r = montarOrcamento(pedido, HOJE)
     // Assert
-    expect(link).toBeNull()
+    expect(r).toEqual({ erro: 'nome' })
   })
 
-  it('montarLinkDeOrcamento_soNome_dataADefinir', () => {
+  it('montarOrcamento_dataPassada_erroNaData', () => {
+    // Arrange
+    const pedido = { ...base, data: '2026-12-06' }
+    // Act
+    const r = montarOrcamento(pedido, HOJE)
+    // Assert
+    expect(r).toEqual({ erro: 'data' })
+  })
+
+  it('montarOrcamento_dataDeHoje_aceita', () => {
+    // Arrange
+    const pedido = { ...base, data: HOJE }
+    // Act
+    const texto = textoDe(pedido)
+    // Assert
+    expect(texto).toContain('Data prevista: 07/12/2026.')
+  })
+
+  it('dataDeHoje_mesEDiaDeUmDigito_completaComZero', () => {
+    // Arrange
+    const agora = new Date(2027, 0, 5, 23, 30)
+    // Act
+    const r = dataDeHoje(agora)
+    // Assert
+    expect(r).toBe('2027-01-05')
+  })
+
+  it('montarOrcamento_soNome_dataADefinir', () => {
     // Arrange
     const pedido = { ...base, nome: '  Ana  ' }
     // Act
-    const link = montarLinkDeOrcamento(pedido)
+    const link = linkDe(pedido)
     // Assert
     expect(link).toMatch(/^https:\/\/wa\.me\/5534998880748\?text=/)
-    expect(textoDe(link)).toBe('Olá, Sandra! Meu nome é Ana.\nGostaria de um orçamento para: Casamento.\nData prevista: a definir.')
+    expect(textoDe(pedido)).toBe('Olá, Sandra! Meu nome é Ana.\nGostaria de um orçamento para: Casamento.\nData prevista: a definir.')
   })
 
-  it('montarLinkDeOrcamento_todosOsCampos_formataDataECodificaTexto', () => {
+  it('montarOrcamento_todosOsCampos_formataDataECodificaTexto', () => {
     // Arrange
     const pedido = { ...base, data: '2027-05-09', whatsapp: '(34) 9 9999-9999', mensagem: ' 80 convidados & jardim ' }
     // Act
-    const texto = textoDe(montarLinkDeOrcamento(pedido))
+    const texto = textoDe(pedido)
     // Assert
     expect(texto).toContain('Data prevista: 09/05/2027.')
     expect(texto).toContain('Meu WhatsApp: (34) 9 9999-9999.')

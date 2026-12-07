@@ -12,10 +12,17 @@ export interface PedidoDeOrcamento {
   mensagem: string
 }
 
-/** Devolve null quando falta o nome, unico campo obrigatorio. */
-export function montarLinkDeOrcamento(pedido: PedidoDeOrcamento): string | null {
+export type Orcamento = { link: string } | { erro: 'nome' | 'data' }
+
+/** Data local no formato do <input type="date">. */
+export const dataDeHoje = (agora = new Date()) =>
+  [agora.getFullYear(), agora.getMonth() + 1, agora.getDate()].map((n) => String(n).padStart(2, '0')).join('-')
+
+/** O nome e obrigatorio; a data e opcional, mas nao pode ter passado. */
+export function montarOrcamento(pedido: PedidoDeOrcamento, hoje = dataDeHoje()): Orcamento {
   const nome = pedido.nome.trim()
-  if (!nome) return null
+  if (!nome) return { erro: 'nome' }
+  if (pedido.data && pedido.data < hoje) return { erro: 'data' }
 
   const data = pedido.data ? pedido.data.split('-').reverse().join('/') : 'a definir'
   const linhas = [
@@ -26,5 +33,5 @@ export function montarLinkDeOrcamento(pedido: PedidoDeOrcamento): string | null 
     pedido.mensagem ? `\n${pedido.mensagem.trim()}` : '',
   ].filter(Boolean)
 
-  return `${LINK_WHATSAPP}?text=${encodeURIComponent(linhas.join('\n'))}`
+  return { link: `${LINK_WHATSAPP}?text=${encodeURIComponent(linhas.join('\n'))}` }
 }

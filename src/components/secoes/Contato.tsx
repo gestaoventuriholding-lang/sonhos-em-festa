@@ -1,29 +1,46 @@
-import { useState, type SyntheticEvent } from 'react'
+import { useEffect, useRef, useState, type SyntheticEvent } from 'react'
 import { instagram, opcoesDoFormulario } from '../../content.ts'
-import { LINK_WHATSAPP, TELEFONE_EXIBIDO, montarLinkDeOrcamento } from '../../whatsapp.ts'
+import { LINK_WHATSAPP, TELEFONE_EXIBIDO, dataDeHoje, montarOrcamento } from '../../whatsapp.ts'
 import { LinkExterno } from '../LinkExterno.tsx'
 
+const mensagensDeErro = {
+  nome: 'Preencha seu nome para continuar.',
+  data: 'Escolha uma data de hoje em diante.',
+}
+
 export function Contato() {
-  const [semNome, setSemNome] = useState(false)
+  const [erro, setErro] = useState<keyof typeof mensagensDeErro | null>(null)
+  const [linkBloqueado, setLinkBloqueado] = useState<string | null>(null)
+  const campoData = useRef<HTMLInputElement>(null)
+
+  // no navegador, e nao no build: a pagina pre-renderizada guardaria a data antiga
+  useEffect(() => {
+    if (campoData.current) campoData.current.min = dataDeHoje()
+  }, [])
 
   const enviar = (e: SyntheticEvent<HTMLFormElement>) => {
     e.preventDefault()
     const form = e.currentTarget
     const dados = new FormData(form)
     const campo = (nome: string) => String(dados.get(nome) ?? '')
-    const link = montarLinkDeOrcamento({
+    const orcamento = montarOrcamento({
       nome: campo('nome'),
       tipo: campo('tipo'),
       data: campo('data'),
       whatsapp: campo('whatsapp'),
       mensagem: campo('mensagem'),
     })
-    setSemNome(!link)
-    if (!link) {
-      form.querySelector<HTMLInputElement>('[name="nome"]')?.focus()
+    setLinkBloqueado(null)
+    if ('erro' in orcamento) {
+      setErro(orcamento.erro)
+      form.querySelector<HTMLInputElement>(`[name="${orcamento.erro}"]`)?.focus()
       return
     }
-    window.open(link, '_blank', 'noopener')
+    setErro(null)
+    // com 'noopener' o retorno seria sempre null e o bloqueio passaria em silencio
+    const janela = window.open(orcamento.link, '_blank')
+    if (janela) janela.opener = null
+    else setLinkBloqueado(orcamento.link)
   }
 
   return (
@@ -53,7 +70,7 @@ export function Contato() {
           </label>
           <label>
             Data prevista
-            <input type="date" name="data" />
+            <input type="date" name="data" ref={campoData} />
           </label>
           <label className="largo">
             Seu WhatsApp
@@ -63,7 +80,12 @@ export function Contato() {
             Mensagem
             <textarea name="mensagem" rows={3} placeholder="Número de convidados, local, o que você imagina para o dia" />
           </label>
-          <p className="erro largo" id="form-erro" role="alert" hidden={!semNome}>Preencha seu nome para continuar.</p>
+          <p className="erro largo" id="form-erro" role="alert" hidden={!erro}>{erro && mensagensDeErro[erro]}</p>
+          {linkBloqueado && (
+            <p className="aviso largo" role="alert">
+              Seu navegador bloqueou a nova aba. <LinkExterno href={linkBloqueado}>Abrir o WhatsApp com a sua mensagem</LinkExterno>
+            </p>
+          )}
           <button type="submit" className="btn btn--escuro largo">Enviar pelo WhatsApp</button>
         </form>
       </div>
