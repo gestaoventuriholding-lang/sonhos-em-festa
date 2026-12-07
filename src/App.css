@@ -351,6 +351,10 @@
 /* a mascara cortaria o contorno de foco do teclado */
 .trilho:focus-visible { -webkit-mask-image: none; mask-image: none; }
 .trilho > * { scroll-snap-align: start; }
+/* o carrossel so rola de lado: a roda do mouse tem de descer a pagina. Os itens
+   entram so com opacidade, porque o deslocamento criaria sobra vertical. */
+.trilho { overflow-y: hidden; }
+.trilho > .revelar { transform: none; }
 .trilho--fotos { grid-auto-columns: calc((100% - 36px) / 3); }
 .trilho--depo { grid-auto-columns: calc((100% - 18px) / 2.25); }
 .setas { display: flex; justify-content: flex-end; gap: 10px; margin-top: 24px; }
