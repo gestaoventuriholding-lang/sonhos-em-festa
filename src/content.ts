@@ -67,6 +67,10 @@ export const fotos: { src: NomeDeImagem; alt: string; titulo: string; legenda: s
   { src: 'servico-casamento', alt: 'Bolo de casamento branco com folhagem', titulo: 'Bolo', legenda: 'Branco com folhagem' },
   { src: 'servico-15anos', alt: 'Bandeja de doces finos com uvas e cerejas', titulo: 'Doces finos', legenda: 'Apresentados com uvas e cerejas' },
   { src: 'hero', alt: 'Mesa de doces com bolo branco de cinco andares e copos-de-leite', titulo: 'Decoração', legenda: 'Copos-de-leite e cristais' },
+  { src: 'cerimonia-palmeiras', alt: 'Cerimônia ao ar livre entre palmeiras, com passarela ladeada por flores rosas e lanternas', titulo: 'Entre palmeiras', legenda: 'Flores rosas e lanternas' },
+  { src: 'cerimonia-lago', alt: 'Cerimônia à beira de um lago, com arco redondo de flores brancas entre duas palmeiras', titulo: 'No lago', legenda: 'Arco redondo de flores brancas' },
+  { src: 'cerimonia-jardim', alt: 'Cerimônia em um jardim, com passarela de madeira, cadeiras e arco de flores brancas', titulo: 'No jardim', legenda: 'Passarela de madeira e flores' },
+  { src: 'salao-vermelho', alt: 'Salão com mesas de toalha vermelha, cadeiras douradas e arranjos altos de rosas', titulo: 'Salão', legenda: 'Rosas, vermelho e dourado' },
 ]
 
 // cada problema com a sua solucao

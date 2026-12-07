@@ -16,6 +16,10 @@ export const imagens = {
   'logo-transparente': [560, 532, [280, 420]],
   'buffet-frios': [920, 1600, [480, 800, 920]],
   'buffet-mesa': [925, 1600, [480, 800, 925]],
+  'cerimonia-palmeiras': [1200, 1600, [480, 800, 1200]],
+  'cerimonia-lago': [900, 1600, [480, 800, 900]],
+  'cerimonia-jardim': [1080, 1349, [480, 800, 1080]],
+  'salao-vermelho': [640, 960, [480, 640]],
 } as const
 
 export type NomeDeImagem = keyof typeof imagens
