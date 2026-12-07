@@ -7,7 +7,7 @@ export function Galeria() {
   const trilho = useRef<HTMLDivElement>(null)
   return (
     <section className="galeria container" id="galeria" aria-labelledby="galeria-titulo">
-      <div className="titulo-lado revelar">
+      <div className="titulo-secao revelar">
         <h2 id="galeria-titulo">
           Celebrações que <em>passaram por aqui.</em>
         </h2>

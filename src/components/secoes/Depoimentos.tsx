@@ -8,7 +8,7 @@ export function Depoimentos() {
   return (
     <section className="depoimentos" aria-labelledby="dep-titulo">
       <div className="container">
-        <div className="titulo-lado revelar">
+        <div className="titulo-secao revelar">
           <h2 id="dep-titulo">
             Quem celebrou <em>com a gente.</em>
           </h2>

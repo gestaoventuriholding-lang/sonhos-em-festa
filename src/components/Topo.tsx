@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { menu } from '../content.ts'
 import { LINK_WHATSAPP } from '../whatsapp.ts'
 import { LinkExterno } from './LinkExterno.tsx'
@@ -7,19 +7,34 @@ export function Topo() {
   const [rolou, setRolou] = useState(false)
   const [aberto, setAberto] = useState(false)
   const fechar = () => setAberto(false)
+  const botao = useRef<HTMLButtonElement>(null)
+
+  useEffect(() => {
+    if (!aberto) return
+    const telaLarga = matchMedia('(min-width: 901px)')
+    const aoTeclar = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return
+      setAberto(false)
+      botao.current?.focus()
+    }
+    const aoAlargar = () => {
+      if (telaLarga.matches) setAberto(false)
+    }
+    document.documentElement.classList.add('menu-aberto')
+    document.addEventListener('keydown', aoTeclar)
+    telaLarga.addEventListener('change', aoAlargar)
+    return () => {
+      document.documentElement.classList.remove('menu-aberto')
+      document.removeEventListener('keydown', aoTeclar)
+      telaLarga.removeEventListener('change', aoAlargar)
+    }
+  }, [aberto])
 
   useEffect(() => {
     const aoRolar = () => setRolou(window.scrollY > 40)
-    const aoTeclar = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setAberto(false)
-    }
     aoRolar()
     window.addEventListener('scroll', aoRolar, { passive: true })
-    document.addEventListener('keydown', aoTeclar)
-    return () => {
-      window.removeEventListener('scroll', aoRolar)
-      document.removeEventListener('keydown', aoTeclar)
-    }
+    return () => window.removeEventListener('scroll', aoRolar)
   }, [])
 
   return (
@@ -31,6 +46,7 @@ export function Topo() {
         </a>
 
         <button
+          ref={botao}
           type="button"
           className="menu-btn"
           aria-expanded={aberto}

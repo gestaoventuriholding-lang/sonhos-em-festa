@@ -47,7 +47,7 @@ function Numero({ valor, contar, mais }: { valor: number; contar?: boolean; mais
 export function Numeros() {
   return (
     <section className="numeros container" aria-labelledby="numeros-titulo">
-      <div className="titulo-lado revelar">
+      <div className="titulo-secao revelar">
         <h2 id="numeros-titulo">
           Cerimonial, decoração <em>e celebrante, juntos.</em>
         </h2>

@@ -7,7 +7,6 @@ export function Duvidas() {
   return (
     <section className="faq container" id="duvidas" aria-labelledby="faq-titulo">
       <div className="faq__topo revelar">
-        <p className="rotulo">Dúvidas</p>
         <h2 id="faq-titulo">
           Perguntas <em>frequentes</em>
         </h2>

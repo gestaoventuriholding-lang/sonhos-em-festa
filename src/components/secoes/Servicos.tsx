@@ -5,7 +5,7 @@ import { Seta } from '../Seta.tsx'
 export function Servicos() {
   return (
     <section className="servicos container" id="servicos">
-      <div className="titulo-lado revelar">
+      <div className="titulo-secao revelar">
         <h2>
           Para cada celebração, <em>um jeito de cuidar.</em>
         </h2>

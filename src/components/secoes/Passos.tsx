@@ -21,7 +21,7 @@ const icones = {
 export function Passos() {
   return (
     <section className="passos container" aria-labelledby="passos-titulo">
-      <div className="titulo-lado revelar">
+      <div className="titulo-secao revelar">
         <h2 id="passos-titulo">
           Como <em>funciona.</em>
         </h2>

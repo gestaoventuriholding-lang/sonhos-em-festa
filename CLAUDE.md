@@ -62,6 +62,8 @@ Tokens em `src/index.css`. Reutilizar; não criar cor, raio ou sombra solta.
 | `--serif` / `--sans` | Lora / Nunito Sans | Títulos / corpo |
 | `--serif` / `--sans` dentro de `.sobre` | Cormorant Garamond / Source Sans 3 | Só a seção Sobre, sem itálico e título em 600 (escolha do cliente) |
 
+Título de seção usa `.titulo-secao`: texto embaixo do título, alinhado à esquerda; não voltar às duas colunas.
+
 Fontes hospedadas no próprio site (importadas em `src/main.tsx`); não voltar ao Google Fonts. Depoimentos em `--sans`, sem itálico.
 
 Antes de criar ou alterar algo visual, carregar a skill `design-10-detalhes`, se disponível. Este arquivo e os tokens vencem a skill.
@@ -80,7 +82,8 @@ Antes de criar ou alterar algo visual, carregar a skill `design-10-detalhes`, se
 - Sem `Co-Authored-By`, "Generated with" ou outro marcador de ferramenta em commit e PR.
 - Nunca versionar `.env`, `*.bak` ou `CLAUDE.local.md`.
 
-## Pendências conhecidas (herdadas do site anterior)
+## Pendências conhecidas
 
-- Rolagem dos carrosséis ignora `prefers-reduced-motion`.
-- Se o navegador bloquear a nova aba, o formulário não mostra link alternativo.
+- Foto do topo em baixa resolução (338×900); falta o original.
+- Cartões de Bodas e Formaturas só com fotos de decoração.
+- Imagens em JPG/PNG sem versões menores para celular.
