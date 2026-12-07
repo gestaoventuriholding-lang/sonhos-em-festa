@@ -1,6 +1,6 @@
 // Regras do contato: todo link wa.me passa por aqui.
-export const NUMERO_WHATSAPP = '553498880748'
-export const TELEFONE_EXIBIDO = '(34) 9888-0748'
+export const NUMERO_WHATSAPP = '5534998880748'
+export const TELEFONE_EXIBIDO = '(34) 99888-0748'
 export const LINK_WHATSAPP = `https://wa.me/${NUMERO_WHATSAPP}`
 
 export interface PedidoDeOrcamento {

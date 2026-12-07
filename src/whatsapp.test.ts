@@ -20,7 +20,7 @@ describe('montarLinkDeOrcamento', () => {
     // Act
     const link = montarLinkDeOrcamento(pedido)
     // Assert
-    expect(link).toMatch(/^https:\/\/wa\.me\/553498880748\?text=/)
+    expect(link).toMatch(/^https:\/\/wa\.me\/5534998880748\?text=/)
     expect(textoDe(link)).toBe('Olá, Sandra! Meu nome é Ana.\nGostaria de um orçamento para: Casamento.\nData prevista: a definir.')
   })
 
