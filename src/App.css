@@ -233,10 +233,14 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
 /* Números */
 .numeros { padding-top: 80px; }
 .numeros__grade, .passos__grade { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
-.numeros__grade li, .passos__grade li { background: var(--branco); border: 1px solid #EADCC9; border-radius: 22px; padding: 28px; box-shadow: 0 20px 40px -32px rgba(74, 54, 39, .6); }
-.numeros__grade strong { display: block; font-family: var(--serif); font-size: clamp(42px, 4.4vw, 60px); font-weight: 600; line-height: 1; color: var(--caramelo); }
-.numeros__grade strong em { font-style: normal; color: color-mix(in srgb, var(--ouro) 50%, var(--caramelo)); }
-.numeros__grade span { display: block; margin-top: 10px; font-size: 15px; line-height: 1.4; color: var(--texto-2); }
+.passos__grade li { background: var(--branco); border: 1px solid #EADCC9; border-radius: 22px; padding: 28px; box-shadow: 0 20px 40px -32px rgba(74, 54, 39, .6); }
+/* sem caixa: uma linha com traco sobre cada numero, como nos rotulos */
+.numeros__grade { column-gap: 32px; row-gap: 28px; }
+.numeros__grade li { position: relative; padding-top: 24px; border-top: 1px solid rgb(74 54 39 / .25); }
+.numeros__grade li::before { content: ""; position: absolute; top: -2px; left: 0; width: 44px; height: 3px; background: var(--caramelo-escuro); }
+.numeros__grade strong { display: block; font-family: var(--serif); font-size: clamp(52px, 6vw, 84px); font-weight: 600; line-height: 1.1; color: var(--cacau); }
+.numeros__grade strong em { font-style: normal; color: var(--caramelo); }
+.numeros__grade span { display: block; margin-top: 8px; font-size: 15px; font-weight: 700; line-height: 1.4; color: var(--caramelo-escuro); }
 @media (max-width: 360px) { .numeros__grade strong { font-size: 36px; } }
 
 /* Como funciona */
@@ -261,8 +265,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
   .hero { padding-top: 96px; }
   .numeros { padding-top: 56px; }
   .passos { padding-top: 80px; padding-bottom: 80px; }
-  .numeros__grade, .passos__grade { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .numeros__grade li, .passos__grade li { padding: 20px; }
+  .numeros__grade, .passos__grade { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .passos__grade { gap: 12px; }
+  .numeros__grade { column-gap: 18px; }
+  .passos__grade li { padding: 20px; }
   .passos__grade li:not(:last-child)::after { display: none; }
 }
 @media (max-width: 560px) { .passos__grade { grid-template-columns: 1fr; } .passos__icone { margin-bottom: 18px; } }
