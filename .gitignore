@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-ssr/
+*.log
+*.local
+*.bak
+.env
+.env.*
+CLAUDE.local.md
+.claude/settings.local.json
