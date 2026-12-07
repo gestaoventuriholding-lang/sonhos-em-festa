@@ -1,10 +1,15 @@
 # Sonhos em Festa — site
 
-Landing page da Sonhos em Festa (Sandra Cássia, cerimonial em Uberlândia).
+Landing page da Sonhos em Festa (Sandra Cássia, cerimonial em Uberlândia). React, TypeScript e Vite.
 
-HTML, CSS e JavaScript puro, sem build. Para rodar localmente, abra `index.html` ou use `npx serve .`.
+```bash
+npm install
+npm run dev      # servidor local
+npm run build    # gera dist/ com a pagina pre-renderizada
+npm run preview  # serve o build
+npm test
+npm run lint
+```
 
-- `index.html` — conteúdo
-- `styles.css` — visual (cores em `:root`)
-- `script.js` — menu do celular, animações e envio do formulário para o WhatsApp
-- `assets/` — fotos
+Listas e textos repetidos em `src/content.ts`, contato em `src/whatsapp.ts`, cores em `src/index.css`.
+Estrutura e regras em `CLAUDE.md`.

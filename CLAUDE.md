@@ -1,0 +1,89 @@
+# CLAUDE.md — Site da Sonhos em Festa
+
+Landing page de uma página da Sonhos em Festa (Sandra Cássia, cerimonialista e celebrante em Uberlândia/MG). Objetivo: levar o visitante ao WhatsApp.
+Idioma do projeto: português do Brasil. Comentários de código em português, sem acentos.
+
+Este repositório é **público**: não escrever aqui caminho de máquina, dado interno ou segredo. A ligação com o Ecossistema fica no `CLAUDE.local.md` (fora do Git).
+
+## Stack
+
+| Item | Valor |
+|---|---|
+| Base | React 19 + TypeScript 6 + Vite 8, estática, sem backend nem banco |
+| Estilo | CSS puro com variáveis: `src/index.css` (tokens e base), `src/App.css` (componentes). Sem Tailwind, sem CSS-in-JS |
+| Dependências de execução | `react`, `react-dom` e as fontes `@fontsource-variable/*`. Outra dependência: perguntar antes |
+| Qualidade | `oxlint`, `vitest`, CI em PR para `main` |
+| Hospedagem | Vercel (`vercel.json`), `https://sonhos-em-festa-chi.vercel.app` |
+| Node | versão em `.nvmrc` |
+
+## Comandos
+
+| Ação | Comando |
+|---|---|
+| Instalar | `npm install` |
+| Desenvolvimento | `npm run dev` |
+| Build (tipos, bundle e pré-renderização) | `npm run build` |
+| Ver o build | `npm run preview` |
+| Lint | `npm run lint -- --deny-warnings` |
+| Testes | `npm test` |
+
+## Estrutura
+
+| Caminho | Papel |
+|---|---|
+| `src/content.ts` | Listas e dados repetidos (menu, serviços, passos, depoimentos, fotos, perguntas) |
+| `src/whatsapp.ts` | Número e montagem do link de orçamento. Todo link `wa.me` passa por aqui. Testado |
+| `src/components/secoes/` | Uma seção por arquivo; a ordem é montada em `src/App.tsx` |
+| `src/components/` | Topo, rodapé, carrossel, barra de progresso, WhatsApp flutuante |
+| `src/useRevelar.ts` | Animação de entrada (`.revelar` → `.visivel`) |
+| `src/entry-server.tsx`, `scripts/prerender.mjs` | Pré-renderização: o texto da página sai no HTML do build |
+| `public/assets/` | Fotos e logos, com URL fixa (usadas no `og:image` e nos dados estruturados) |
+| `index.html` | `<head>`: meta tags, Open Graph, fontes e JSON-LD |
+
+## Cuidados
+
+- Os textos curtos de cada seção ficam no próprio componente; listas ficam em `content.ts`.
+- Perguntas frequentes existem em `content.ts` e no JSON-LD do `index.html`. Um teste falha se divergirem.
+- Telefone aparece em `src/whatsapp.ts` e no JSON-LD. Domínio aparece em `index.html`, `public/robots.txt` e `public/sitemap.xml`.
+- A página é pré-renderizada: nada de `window` ou `document` fora de `useEffect` e de manipuladores de evento.
+- Não inventar depoimento, número, foto ou promessa. O que não veio da cliente não entra.
+
+## Identidade visual
+
+Tokens em `src/index.css`. Reutilizar; não criar cor, raio ou sombra solta.
+
+| Token | Valor | Uso |
+|---|---|---|
+| `--creme` / `--areia` / `--nude` | `#F8F2EA` / `#EFE3D3` / `#E2CDB2` | Fundos claros |
+| `--branco` | `#FFFDF9` | Cartões e texto sobre fundo escuro |
+| `--caramelo` | `#8A6239` | Cor principal: links, destaques |
+| `--ouro` / `--ouro-claro` | `#C9A46A` / `#E3C590` | Detalhes; `ouro-claro` para texto sobre escuro |
+| `--cacau` | `#2E241C` | Texto e fundos escuros |
+| `--serif` / `--sans` | Lora / Nunito Sans | Títulos / corpo |
+| `--serif` / `--sans` dentro de `.sobre` | Cormorant Garamond / Source Sans 3 | Só a seção Sobre, sem itálico e título em 600 (escolha do cliente) |
+
+Título de seção usa `.titulo-secao`: texto embaixo do título, alinhado à esquerda; não voltar às duas colunas.
+
+Fontes hospedadas no próprio site (importadas em `src/main.tsx`); não voltar ao Google Fonts. Depoimentos em `--sans`, sem itálico.
+
+Antes de criar ou alterar algo visual, carregar a skill `design-10-detalhes`, se disponível. Este arquivo e os tokens vencem a skill.
+
+## Definição de pronto
+
+1. `npm run lint -- --deny-warnings`, `npm test` e `npm run build` sem erro.
+2. Conferir o build (`npm run preview`) em 390, 768 e 1440 px, sem rolagem lateral.
+3. Navegação por teclado e `prefers-reduced-motion` em toda animação nova.
+4. Relatar o que não foi verificado como não verificado.
+
+## Git
+
+- `main` é produção. Trabalhar em branch e abrir PR.
+- Conventional Commits em português, atômicos. Commitar e publicar só quando pedido.
+- Sem `Co-Authored-By`, "Generated with" ou outro marcador de ferramenta em commit e PR.
+- Nunca versionar `.env`, `*.bak` ou `CLAUDE.local.md`.
+
+## Pendências conhecidas
+
+- Foto do topo em baixa resolução (338×900); falta o original.
+- Cartões de Bodas e Formaturas só com fotos de decoração.
+- Imagens em JPG/PNG sem versões menores para celular.

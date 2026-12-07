@@ -1,0 +1,68 @@
+// Todo texto e dado repetido do site mora aqui. As perguntas tambem estao nos
+// dados estruturados do index.html; content.test.ts falha se divergirem.
+export const instagram = {
+  empresa: { usuario: '@sonhos.em.festas', link: 'https://instagram.com/sonhos.em.festas' },
+  sandra: { usuario: '@sandracassia30', link: 'https://instagram.com/sandracassia30' },
+}
+
+export const menu = [
+  { href: '#servicos', texto: 'Serviços' },
+  { href: '#sobre', texto: 'A Sandra' },
+  { href: '#galeria', texto: 'Galeria' },
+  { href: '#duvidas', texto: 'Dúvidas' },
+  { href: '#contato', texto: 'Contato' },
+]
+
+export const tiposDeEvento = ['Casamentos', 'Bodas', '15 anos', 'Formaturas']
+
+export const opcoesDoFormulario = ['Casamento', 'Bodas', '15 anos', 'Formatura', 'Outro']
+
+export const numeros: { valor: number; contar?: boolean; mais?: boolean; legenda: string }[] = [
+  { valor: 15, contar: true, mais: true, legenda: 'anos de cerimonial' },
+  { valor: 5000, contar: true, mais: true, legenda: 'sonhos realizados' },
+  { valor: 4, legenda: 'tipos de celebração' },
+  { valor: 3, legenda: 'frentes: assessoria, cerimonial e decoração' },
+]
+
+export const servicos = [
+  { titulo: 'Casamentos', texto: 'Assessoria completa e cerimonial do início ao fim.', foto: '/assets/noiva.jpg', alt: 'Noiva com véu ao vento diante de arco de rosas brancas e azuis', variante: 'noiva' },
+  { titulo: 'Bodas', texto: 'Renovação de votos para casais e suas famílias.', foto: '/assets/servico-bodas.jpg', alt: 'Arranjo de lírios brancos sobre a mesa', variante: 'bodas' },
+  { titulo: '15 anos', texto: 'A festa da debutante com a família tranquila.', foto: '/assets/debutante.jpg', alt: 'Sandra Cássia com a debutante de coroa e vestido rosa, foto de Henry Cruz', variante: 'debutante' },
+  { titulo: 'Formaturas', texto: 'Cerimônia e festa com cronograma bem amarrado.', foto: '/assets/servico-formatura.jpg', alt: 'Mesa decorada com copos-de-leite e bolo', variante: 'formatura' },
+]
+
+export const passos = [
+  { icone: 'conversa', titulo: 'Fale com a Sandra', texto: 'Conte a data, o tipo de evento, o número de convidados e o local.' },
+  { icone: 'proposta', titulo: 'Receba a proposta', texto: 'A resposta vem com a disponibilidade da data e a proposta de atendimento.' },
+  { icone: 'agenda', titulo: 'Planejem juntos', texto: 'Roteiro do dia, cronograma, equipe e fornecedores alinhados antes da festa.' },
+  { icone: 'coracao', titulo: 'Aproveitem o dia', texto: 'A equipe cuida dos bastidores e conduz tudo para vocês viverem o momento.' },
+] as const
+
+export const depoimentos: { texto: string; autor: string; escuro?: boolean }[] = [
+  { texto: 'Vocês fizeram tudo lindo, exatamente do jeitinho que eu sonhei. Sou muito grata por cada detalhe, pela dedicação e por terem cuidado de tudo com tanto amor. Foi tudo perfeito!', autor: 'Noiva · Casamento' },
+  { texto: 'A cerimônia foi linda e emocionante. As palavras da Sandra tocaram meu coração e a organização foi impecável. Mas o que mais me marcou foi o carinho da equipe: o tempo todo perguntando se estávamos bem e se precisávamos de alguma coisa. Obrigada por tornar nosso sonho realidade.', autor: 'Noiva · Cerimônia e celebração', escuro: true },
+  { texto: 'Obrigado por todo o cuidado num momento tão especial das nossas vidas. Ficou tudo lindo, e o carinho da equipe fez toda a diferença. Que Deus continue abençoando suas mãos. Indicamos de olhos fechados.', autor: 'Casal atendido', escuro: true },
+  { texto: 'Obrigada pelo trabalho impecável! Ficou tudo lindo, muito além do que eu imaginava. Mesmo com as adversidades, vocês entregaram o melhor no nosso casamento. A equipe foi maravilhosa e fez desse sonho o mais importante da minha vida.', autor: 'Noivos · Casamento' },
+]
+
+export const fotos = [
+  { src: '/assets/mesa-madeira.jpg', alt: 'Mesa de doces em madeira com arranjos de flores brancas, cortina de folhagem e luminárias em formato de flor', titulo: 'Mesa de doces', legenda: 'Madeira, folhagem e flores brancas' },
+  { src: '/assets/debutante-2.jpg', alt: 'Sandra Cássia abraçada à debutante de vestido preto', titulo: '15 anos', legenda: 'A Sandra com a debutante' },
+  { src: '/assets/servico-casamento.jpg', alt: 'Bolo de casamento branco com folhagem', titulo: 'Bolo', legenda: 'Branco com folhagem' },
+  { src: '/assets/servico-15anos.jpg', alt: 'Bandeja de doces finos com uvas e cerejas', titulo: 'Doces finos', legenda: 'Apresentados com uvas e cerejas' },
+  { src: '/assets/hero.jpg', alt: 'Mesa de doces com bolo branco de cinco andares e copos-de-leite', titulo: 'Decoração', legenda: 'Copos-de-leite e cristais' },
+]
+
+export const comparativo = {
+  sem: ['Você coordena fornecedores no próprio dia', 'Atrasos sem ninguém para resolver', 'A família trabalhando em vez de aproveitar', 'Cerimônia sem roteiro definido'],
+  com: ['Roteiro e cronograma prontos antes da festa', 'Equipe cuidando de tudo nos bastidores', 'Fornecedores alinhados no horário certo', 'Vocês e a família só aproveitam'],
+}
+
+export const perguntas = [
+  { pergunta: 'Com quanto tempo de antecedência devo contratar?', resposta: 'Quanto antes, melhor. A agenda é organizada por data, e os fins de semana mais procurados costumam ser reservados primeiro. Mande a data do seu evento pelo WhatsApp para saber se ela está disponível.' },
+  { pergunta: 'Vocês atendem fora de Uberlândia?', resposta: 'Sim. Atendemos Uberlândia e região. Para eventos em outras cidades, consulte a disponibilidade e as condições de deslocamento.' },
+  { pergunta: 'O que está incluso na assessoria e no cerimonial?', resposta: 'O acompanhamento desde a primeira conversa, a montagem do roteiro do dia, a coordenação da equipe e dos fornecedores e a condução de tudo no dia do evento. A decoração pode ser incluída no pacote.' },
+  { pergunta: 'A Sandra pode ser a celebrante do casamento?', resposta: 'Sim. Além do cerimonial, a Sandra atua como celebrante. Ela escreve a cerimônia a partir das conversas com o casal e conduz tudo no tom que faz sentido para a família.' },
+  { pergunta: 'Que tipos de evento vocês fazem?', resposta: 'Casamentos, bodas, festas de 15 anos e formaturas. Se a sua celebração for de outro tipo, fale com a gente.' },
+  { pergunta: 'Como peço um orçamento?', resposta: 'Preencha o formulário logo abaixo ou chame no WhatsApp. Conte a data, o tipo de evento, o número de convidados e o local, que a Sandra responde com a disponibilidade e uma proposta.' },
+]
