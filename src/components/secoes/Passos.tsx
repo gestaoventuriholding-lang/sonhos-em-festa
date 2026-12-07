@@ -23,7 +23,7 @@ export function Passos() {
     <section className="passos container" aria-labelledby="passos-titulo">
       <div className="titulo-secao revelar">
         <h2 id="passos-titulo">
-          Como <em>funciona.</em>
+          Como <em>funciona</em>
         </h2>
         <p>Do primeiro contato ao dia da festa, em um processo simples e próximo.</p>
       </div>

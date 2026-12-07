@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { menu } from '../content.ts'
 import { LINK_WHATSAPP } from '../whatsapp.ts'
+import { Icone } from './Icone.tsx'
 import { LinkExterno } from './LinkExterno.tsx'
 
 export function Topo() {
@@ -64,8 +65,8 @@ export function Topo() {
               {item.texto}
             </a>
           ))}
-          <LinkExterno href={LINK_WHATSAPP} className="btn btn--escuro btn--menu" onClick={fechar}>
-            Falar no WhatsApp
+          <LinkExterno href={LINK_WHATSAPP} className="btn btn--cheio btn--menu" onClick={fechar}>
+            <Icone nome="whatsapp" /> Falar no WhatsApp
           </LinkExterno>
         </nav>
       </div>

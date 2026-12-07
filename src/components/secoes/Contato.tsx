@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type SyntheticEvent } from 'react'
 import { instagram, opcoesDoFormulario } from '../../content.ts'
 import { LINK_WHATSAPP, TELEFONE_EXIBIDO, dataDeHoje, montarOrcamento } from '../../whatsapp.ts'
+import { Icone } from '../Icone.tsx'
 import { LinkExterno } from '../LinkExterno.tsx'
 
 const mensagensDeErro = {
@@ -51,7 +52,9 @@ export function Contato() {
             Vamos conversar sobre <em>a sua data?</em>
           </h2>
           <p>Envie a data e o tipo de celebração. A Sandra responde com a disponibilidade e uma proposta de atendimento.</p>
-          <LinkExterno href={LINK_WHATSAPP} className="btn btn--branco">WhatsApp {TELEFONE_EXIBIDO}</LinkExterno>
+          <LinkExterno href={LINK_WHATSAPP} className="btn btn--claro">
+            <Icone nome="whatsapp" /> WhatsApp {TELEFONE_EXIBIDO}
+          </LinkExterno>
           <p className="contato__mini">
             Instagram <LinkExterno href={instagram.empresa.link}>{instagram.empresa.usuario}</LinkExterno> · Uberlândia e região
           </p>
@@ -86,7 +89,9 @@ export function Contato() {
               Seu navegador bloqueou a nova aba. <LinkExterno href={linkBloqueado}>Abrir o WhatsApp com a sua mensagem</LinkExterno>
             </p>
           )}
-          <button type="submit" className="btn btn--escuro largo">Enviar pelo WhatsApp</button>
+          <button type="submit" className="btn btn--cheio largo">
+            <Icone nome="whatsapp" /> Enviar pelo WhatsApp
+          </button>
         </form>
       </div>
     </section>

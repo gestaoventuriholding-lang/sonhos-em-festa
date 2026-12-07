@@ -1,29 +1,34 @@
 import { servicos } from '../../content.ts'
 import { atraso } from '../../estilo.ts'
 import { Seta } from '../Seta.tsx'
+import { TituloRolante } from '../TituloRolante.tsx'
+import { imagemDeCartao } from '../../imagens.ts'
 
 export function Servicos() {
   return (
     <section className="servicos container" id="servicos">
       <div className="titulo-secao revelar">
         <h2>
-          Para cada celebração, <em>um jeito de cuidar.</em>
+          Para cada celebração, <em>um jeito de cuidar</em>
         </h2>
         <p>Assessoria, cerimonial e decoração, da primeira conversa até o último convidado.</p>
       </div>
       <div className="servicos__grade">
         {servicos.map((s, i) => (
-          <article key={s.titulo} className="servico revelar" style={atraso(i)}>
+          <article key={s.titulo} className="servico cartao revelar" style={atraso(i)}>
             <div className={`servico__foto servico__foto--${s.variante}`}>
-              <img src={s.foto} alt={s.alt} loading="lazy" />
+              <img {...imagemDeCartao(s.foto, 600, '(max-width: 640px) 100vw, (max-width: 900px) 50vw, 25vw')} alt={s.alt} loading="lazy" />
             </div>
-            <div className="servico__texto">
-              <h3>{s.titulo}</h3>
-              <p>{s.texto}</p>
-              <a href="#contato" className="servico__link" aria-label={`Consultar data para ${s.titulo}`}>
-                Consultar data <Seta />
-              </a>
-            </div>
+            <a href="#contato" className="cartao__corpo">
+              <Seta />
+              <div className="cartao__texto">
+                <h3>
+                  <TituloRolante texto={s.titulo} />
+                </h3>
+                <p>{s.texto}</p>
+                <span className="so-leitor">Consultar data</span>
+              </div>
+            </a>
           </article>
         ))}
       </div>

@@ -1,3 +1,5 @@
+import type { NomeDeImagem } from './imagens.ts'
+
 // Todo texto e dado repetido do site mora aqui. As perguntas tambem estao nos
 // dados estruturados do index.html; content.test.ts falha se divergirem.
 export const instagram = {
@@ -24,11 +26,11 @@ export const numeros: { valor: number; contar?: boolean; mais?: boolean; legenda
   { valor: 3, legenda: 'frentes: assessoria, cerimonial e decoração' },
 ]
 
-export const servicos = [
-  { titulo: 'Casamentos', texto: 'Assessoria completa e cerimonial do início ao fim.', foto: '/assets/noiva.jpg', alt: 'Noiva com véu ao vento diante de arco de rosas brancas e azuis', variante: 'noiva' },
-  { titulo: 'Bodas', texto: 'Renovação de votos para casais e suas famílias.', foto: '/assets/servico-bodas.jpg', alt: 'Arranjo de lírios brancos sobre a mesa', variante: 'bodas' },
-  { titulo: '15 anos', texto: 'A festa da debutante com a família tranquila.', foto: '/assets/debutante.jpg', alt: 'Sandra Cássia com a debutante de coroa e vestido rosa, foto de Henry Cruz', variante: 'debutante' },
-  { titulo: 'Formaturas', texto: 'Cerimônia e festa com cronograma bem amarrado.', foto: '/assets/servico-formatura.jpg', alt: 'Mesa decorada com copos-de-leite e bolo', variante: 'formatura' },
+export const servicos: { titulo: string; texto: string; foto: NomeDeImagem; alt: string; variante: string }[] = [
+  { titulo: 'Casamentos', texto: 'Assessoria completa e cerimonial do início ao fim.', foto: 'noiva', alt: 'Noiva com véu ao vento diante de arco de rosas brancas e azuis', variante: 'noiva' },
+  { titulo: 'Bodas', texto: 'Renovação de votos para casais e suas famílias.', foto: 'servico-bodas', alt: 'Arranjo de lírios brancos sobre a mesa', variante: 'bodas' },
+  { titulo: '15 anos', texto: 'A festa da debutante com a família tranquila.', foto: 'debutante', alt: 'Sandra Cássia com a debutante de coroa e vestido rosa, foto de Henry Cruz', variante: 'debutante' },
+  { titulo: 'Formaturas', texto: 'Cerimônia e festa com cronograma bem amarrado.', foto: 'servico-formatura', alt: 'Mesa decorada com copos-de-leite e bolo', variante: 'formatura' },
 ]
 
 export const passos = [
@@ -45,18 +47,21 @@ export const depoimentos: { texto: string; autor: string; escuro?: boolean }[] =
   { texto: 'Obrigada pelo trabalho impecável! Ficou tudo lindo, muito além do que eu imaginava. Mesmo com as adversidades, vocês entregaram o melhor no nosso casamento. A equipe foi maravilhosa e fez desse sonho o mais importante da minha vida.', autor: 'Noivos · Casamento' },
 ]
 
-export const fotos = [
-  { src: '/assets/mesa-madeira.jpg', alt: 'Mesa de doces em madeira com arranjos de flores brancas, cortina de folhagem e luminárias em formato de flor', titulo: 'Mesa de doces', legenda: 'Madeira, folhagem e flores brancas' },
-  { src: '/assets/debutante-2.jpg', alt: 'Sandra Cássia abraçada à debutante de vestido preto', titulo: '15 anos', legenda: 'A Sandra com a debutante' },
-  { src: '/assets/servico-casamento.jpg', alt: 'Bolo de casamento branco com folhagem', titulo: 'Bolo', legenda: 'Branco com folhagem' },
-  { src: '/assets/servico-15anos.jpg', alt: 'Bandeja de doces finos com uvas e cerejas', titulo: 'Doces finos', legenda: 'Apresentados com uvas e cerejas' },
-  { src: '/assets/hero.jpg', alt: 'Mesa de doces com bolo branco de cinco andares e copos-de-leite', titulo: 'Decoração', legenda: 'Copos-de-leite e cristais' },
+export const fotos: { src: NomeDeImagem; alt: string; titulo: string; legenda: string }[] = [
+  { src: 'mesa-madeira', alt: 'Mesa de doces em madeira com arranjos de flores brancas, cortina de folhagem e luminárias em formato de flor', titulo: 'Mesa de doces', legenda: 'Madeira, folhagem e flores brancas' },
+  { src: 'debutante-2', alt: 'Sandra Cássia abraçada à debutante de vestido preto', titulo: '15 anos', legenda: 'A Sandra com a debutante' },
+  { src: 'servico-casamento', alt: 'Bolo de casamento branco com folhagem', titulo: 'Bolo', legenda: 'Branco com folhagem' },
+  { src: 'servico-15anos', alt: 'Bandeja de doces finos com uvas e cerejas', titulo: 'Doces finos', legenda: 'Apresentados com uvas e cerejas' },
+  { src: 'hero', alt: 'Mesa de doces com bolo branco de cinco andares e copos-de-leite', titulo: 'Decoração', legenda: 'Copos-de-leite e cristais' },
 ]
 
-export const comparativo = {
-  sem: ['Você coordena fornecedores no próprio dia', 'Atrasos sem ninguém para resolver', 'A família trabalhando em vez de aproveitar', 'Cerimônia sem roteiro definido'],
-  com: ['Roteiro e cronograma prontos antes da festa', 'Equipe cuidando de tudo nos bastidores', 'Fornecedores alinhados no horário certo', 'Vocês e a família só aproveitam'],
-}
+// cada problema com a sua solucao
+export const comparativo = [
+  { sem: 'Você coordena fornecedores no próprio dia', com: 'Fornecedores alinhados no horário certo' },
+  { sem: 'Atrasos sem ninguém para resolver', com: 'Equipe cuidando de tudo nos bastidores' },
+  { sem: 'A família trabalhando em vez de aproveitar', com: 'Vocês e a família só aproveitam' },
+  { sem: 'Cerimônia sem roteiro definido', com: 'Roteiro e cronograma prontos antes da festa' },
+]
 
 export const perguntas = [
   { pergunta: 'Com quanto tempo de antecedência devo contratar?', resposta: 'Quanto antes, melhor. A agenda é organizada por data, e os fins de semana mais procurados costumam ser reservados primeiro. Mande a data do seu evento pelo WhatsApp para saber se ela está disponível.' },

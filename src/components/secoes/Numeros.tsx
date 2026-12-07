@@ -49,7 +49,7 @@ export function Numeros() {
     <section className="numeros container" aria-labelledby="numeros-titulo">
       <div className="titulo-secao revelar">
         <h2 id="numeros-titulo">
-          Cerimonial, decoração <em>e celebrante, juntos.</em>
+          Cerimonial, decoração <em>e celebrante, juntos</em>
         </h2>
         <p>Há mais de 15 anos em Uberlândia, a Sandra cuida do roteiro, da equipe e dos fornecedores para que a família aproveite a própria festa.</p>
       </div>
