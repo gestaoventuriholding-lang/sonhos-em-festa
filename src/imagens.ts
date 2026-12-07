@@ -13,6 +13,7 @@ export const imagens = {
   hero: [1600, 900, [480, 800, 1200, 1600]],
   sandra: [1024, 1536, [480, 800, 1024]],
   'sandra-recorte': [338, 900, [338]],
+  'sandra-retrato': [1200, 1600, [480, 800, 1200]],
   'logo-transparente': [560, 532, [280, 420]],
   'buffet-frios': [920, 1600, [480, 800, 920]],
   'buffet-mesa': [925, 1600, [480, 800, 925]],
@@ -20,6 +21,9 @@ export const imagens = {
   'cerimonia-lago': [900, 1600, [480, 800, 900]],
   'cerimonia-jardim': [1080, 1349, [480, 800, 1080]],
   'salao-vermelho': [640, 960, [480, 640]],
+  'sandra-mesa-azul': [898, 1600, [480, 800, 898]],
+  'mesa-lilas': [1200, 1600, [480, 800, 1200]],
+  'mesa-flores-suspensas': [900, 1600, [480, 800, 900]],
 } as const
 
 export type NomeDeImagem = keyof typeof imagens

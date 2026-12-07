@@ -1,6 +1,6 @@
 import { atraso } from '../../estilo.ts'
 import { imagem } from '../../imagens.ts'
-import { LINK_BUFFET, TELEFONE_BUFFET } from '../../whatsapp.ts'
+import { LINK_BUFFET } from '../../whatsapp.ts'
 import { Icone } from '../Icone.tsx'
 import { LinkExterno } from '../LinkExterno.tsx'
 
@@ -17,9 +17,9 @@ export function Buffet() {
         <h2 id="buffet-titulo">
           JB Buffet <em>Sonhos em Festas</em>
         </h2>
-        <p>O buffet do esposo da Sandra. Fale direto pelo WhatsApp do buffet para saber o que pode ser servido na sua celebração.</p>
+        <p>O buffet de João Batista, esposo da Sandra, também realiza coffee break. Chame no WhatsApp para saber mais.</p>
         <LinkExterno href={LINK_BUFFET} className="btn btn--cheio">
-          <Icone nome="whatsapp" /> Buffet {TELEFONE_BUFFET}
+          <Icone nome="whatsapp" /> Mais informações do buffet
         </LinkExterno>
       </div>
       <div className="buffet__fotos">
