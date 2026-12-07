@@ -1,8 +1,10 @@
 import { useEffect, useRef } from 'react'
 import { instagram } from '../content.ts'
 import { LINK_WHATSAPP, TELEFONE_EXIBIDO } from '../whatsapp.ts'
+import { Icone } from './Icone.tsx'
 import { LinkExterno } from './LinkExterno.tsx'
 import { Seta } from './Seta.tsx'
+import { imagem } from '../imagens.ts'
 
 const ANO_DO_BUILD = new Date().getFullYear()
 
@@ -18,16 +20,16 @@ export function Rodape() {
     <footer className="rodape">
       <div className="container rodape__inner">
         <div className="rodape__marca">
-          <img className="rodape__logo" src="/assets/logo-transparente.png" alt="Sonhos em Festa, assessoria e cerimonial" width="120" height="114" loading="lazy" />
-          <p className="rodape__frase">Cada detalhe da sua festa, cuidado de perto.</p>
+          <img className="rodape__logo" {...imagem('logo-transparente', '140px')} alt="Sonhos em Festa, assessoria e cerimonial" loading="lazy" />
+          <p className="rodape__frase">Cada detalhe da sua festa, cuidado de perto</p>
           <div className="rodape__redes">
-            <LinkExterno href={instagram.empresa.link}>Instagram</LinkExterno>
-            <LinkExterno href={LINK_WHATSAPP}>WhatsApp</LinkExterno>
+            <LinkExterno href={instagram.empresa.link}><Icone nome="instagram" /> Instagram</LinkExterno>
+            <LinkExterno href={LINK_WHATSAPP}><Icone nome="whatsapp" /> WhatsApp</LinkExterno>
           </div>
         </div>
         <div className="rodape__contato">
-          <p className="rodape__titulo">Dê o primeiro passo para a celebração que vocês sonham.</p>
-          <a href="#contato" className="btn btn--seta">
+          <p className="rodape__titulo">Dê o primeiro passo para a celebração que vocês sonham</p>
+          <a href="#contato" className="btn btn--claro">
             Solicitar orçamento <Seta />
           </a>
           <dl className="rodape__dados">

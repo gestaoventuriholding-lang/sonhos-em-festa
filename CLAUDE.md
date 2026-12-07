@@ -35,6 +35,8 @@ Este repositório é **público**: não escrever aqui caminho de máquina, dado 
 | `src/whatsapp.ts` | Número e montagem do link de orçamento. Todo link `wa.me` passa por aqui. Testado |
 | `src/components/secoes/` | Uma seção por arquivo; a ordem é montada em `src/App.tsx` |
 | `src/components/` | Topo, rodapé, carrossel, barra de progresso, WhatsApp flutuante |
+| `src/imagens.ts` | Fotos em WebP e seus tamanhos. Testado |
+| `src/components/Icone.tsx` | Todos os ícones do site |
 | `src/useRevelar.ts` | Animação de entrada (`.revelar` → `.visivel`) |
 | `src/entry-server.tsx`, `scripts/prerender.mjs` | Pré-renderização: o texto da página sai no HTML do build |
 | `public/assets/` | Fotos e logos, com URL fixa (usadas no `og:image` e nos dados estruturados) |
@@ -64,6 +66,12 @@ Tokens em `src/index.css`. Reutilizar; não criar cor, raio ou sombra solta.
 
 Título de seção usa `.titulo-secao`: texto embaixo do título, alinhado à esquerda; não voltar às duas colunas.
 
+Títulos sem ponto final (interrogação permanece). Botões com cantos de `--raio-botao`, sem pílula nem disco na seta: `.btn--claro` sobre escuro, `.btn--cheio` e contornos sobre claro. Usam as variantes `.btn` de `src/App.css` e ícones de `Icone.tsx`; não usar caractere de texto como ícone.
+
+Cartões com foto usam `.cartao`: sem cor até o hover ou foco (colorida no toque), zoom, seta que gira quando há link e `TituloRolante`. Modelo escolhido pelo usuário; não colocar botão dentro deles.
+
+Foto nova: guardar o original em `public/assets/`, gerar as versões WebP em `public/assets/web/` (`nome-largura.webp`, sem ampliar) e registrar em `src/imagens.ts`.
+
 Fontes hospedadas no próprio site (importadas em `src/main.tsx`); não voltar ao Google Fonts. Depoimentos em `--sans`, sem itálico.
 
 Antes de criar ou alterar algo visual, carregar a skill `design-10-detalhes`, se disponível. Este arquivo e os tokens vencem a skill.
@@ -86,4 +94,4 @@ Antes de criar ou alterar algo visual, carregar a skill `design-10-detalhes`, se
 
 - Foto do topo em baixa resolução (338×900); falta o original.
 - Cartões de Bodas e Formaturas só com fotos de decoração.
-- Imagens em JPG/PNG sem versões menores para celular.
+- `public/assets/logo.png` não é usado pela página.

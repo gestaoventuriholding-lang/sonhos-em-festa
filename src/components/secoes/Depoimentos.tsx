@@ -10,7 +10,7 @@ export function Depoimentos() {
       <div className="container">
         <div className="titulo-secao revelar">
           <h2 id="dep-titulo">
-            Quem celebrou <em>com a gente.</em>
+            Quem celebrou <em>com a gente</em>
           </h2>
           <p>Palavras de noivas e casais sobre a cerimônia, a organização e o carinho da equipe.</p>
         </div>

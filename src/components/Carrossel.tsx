@@ -1,6 +1,23 @@
-import { useEffect, type ReactNode, type RefObject } from 'react'
+import { useEffect, useState, type ReactNode, type RefObject } from 'react'
+import { Icone } from './Icone.tsx'
 
 export function Setas({ trilho, nome }: { trilho: RefObject<HTMLDivElement | null>; nome: string }) {
+  const [pontas, setPontas] = useState({ inicio: true, fim: false })
+
+  useEffect(() => {
+    const el = trilho.current
+    if (!el) return
+    const atualizar = () =>
+      setPontas({ inicio: el.scrollLeft <= 1, fim: el.scrollWidth - el.clientWidth - el.scrollLeft <= 1 })
+    atualizar()
+    el.addEventListener('scroll', atualizar, { passive: true })
+    window.addEventListener('resize', atualizar)
+    return () => {
+      el.removeEventListener('scroll', atualizar)
+      window.removeEventListener('resize', atualizar)
+    }
+  }, [trilho])
+
   const rolar = (direcao: 1 | -1) => {
     const primeiro = trilho.current?.firstElementChild
     if (!primeiro) return
@@ -10,8 +27,13 @@ export function Setas({ trilho, nome }: { trilho: RefObject<HTMLDivElement | nul
   }
   return (
     <div className="setas">
-      <button type="button" aria-label={`${nome}: anterior`} onClick={() => rolar(-1)}>←</button>
-      <button type="button" aria-label={`${nome}: próximo`} onClick={() => rolar(1)}>→</button>
+      {/* aria-disabled em vez de disabled: o botao nao perde o foco do teclado na ponta */}
+      <button type="button" aria-label={`${nome}: anterior`} aria-disabled={pontas.inicio} onClick={() => rolar(-1)}>
+        <Icone nome="anterior" />
+      </button>
+      <button type="button" aria-label={`${nome}: próximo`} aria-disabled={pontas.fim} onClick={() => rolar(1)}>
+        <Icone nome="proximo" />
+      </button>
     </div>
   )
 }

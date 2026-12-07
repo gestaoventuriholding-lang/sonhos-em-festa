@@ -14,13 +14,14 @@
   --serif: 'Lora Variable', Georgia, serif;
   --sans: 'Nunito Sans Variable', 'Helvetica Neue', Arial, sans-serif;
   --sombra: 0 24px 48px -26px rgba(74, 54, 39, .55);
+  --raio-botao: 14px;
   --curva: cubic-bezier(.2, .7, .2, 1);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 body { margin: 0; background: var(--creme); color: var(--texto); font-family: var(--sans); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: var(--caramelo); }
 a:hover { color: var(--cacau); }
 h1, h2, h3 { font-family: var(--serif); font-weight: 500; margin: 0; line-height: 1.05; letter-spacing: -.01em; text-wrap: balance; }
