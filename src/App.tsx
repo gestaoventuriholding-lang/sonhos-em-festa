@@ -1,4 +1,5 @@
 import { BarraDeProgresso } from './components/BarraDeProgresso.tsx'
+import { Portfolio } from './components/Portfolio.tsx'
 import { Rodape } from './components/Rodape.tsx'
 import { Topo } from './components/Topo.tsx'
 import { WhatsAppFlutuante } from './components/WhatsAppFlutuante.tsx'
@@ -41,6 +42,7 @@ export default function App() {
       </main>
       <Rodape />
       <WhatsAppFlutuante />
+      <Portfolio />
     </>
   )
 }

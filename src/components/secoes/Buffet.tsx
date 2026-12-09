@@ -7,6 +7,8 @@ import { LinkExterno } from '../LinkExterno.tsx'
 const fotos = [
   { nome: 'buffet-frios', alt: 'Tábua de frios com queijos, embutidos, pães e melão decorado com uvas' },
   { nome: 'buffet-mesa', alt: 'Mesa de buffet com várias travessas de frios e frutas, com o bolo ao fundo' },
+  { nome: 'buffet-frutas', alt: 'Travessa redonda com folhas, tomates-cereja, azeitonas e uvas' },
+  { nome: 'buffet-travessas', alt: 'Mesa comprida com travessas de frios, queijos e frutas' },
 ] as const
 
 export function Buffet() {
@@ -24,7 +26,7 @@ export function Buffet() {
       </div>
       <div className="buffet__fotos">
         {fotos.map((f, i) => (
-          <img key={f.nome} className="revelar" style={atraso(i)} {...imagem(f.nome, '(max-width: 900px) 50vw, 30vw')} alt={f.alt} loading="lazy" />
+          <img key={f.nome} className="revelar" style={atraso(i % 2)} {...imagem(f.nome, '(max-width: 900px) 50vw, 30vw')} alt={f.alt} loading="lazy" />
         ))}
       </div>
     </section>
