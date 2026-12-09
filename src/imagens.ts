@@ -24,6 +24,8 @@ export const imagens = {
   'sandra-mesa-azul': [898, 1600, [480, 800, 898]],
   'mesa-lilas': [1200, 1600, [480, 800, 1200]],
   'mesa-flores-suspensas': [900, 1600, [480, 800, 900]],
+  'buffet-frutas': [1200, 800, [480, 1200]],
+  'buffet-travessas': [960, 1280, [480, 960]],
 } as const
 
 export type NomeDeImagem = keyof typeof imagens

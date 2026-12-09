@@ -460,6 +460,7 @@ a.cartao__corpo { background: linear-gradient(to bottom, rgba(35, 25, 17, .55), 
 .buffet .titulo-secao .btn { margin-top: 8px; }
 .buffet__fotos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .buffet__fotos img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 80%; border-radius: 22px; }
+.buffet__fotos img:nth-child(n + 3) { object-position: center; }
 @media (max-width: 900px) { .buffet { grid-template-columns: 1fr; gap: 32px; padding-bottom: 72px; } .buffet__fotos { gap: 12px; } }
 @media (max-width: 380px) { .buffet .btn { padding-inline: 16px; font-size: 15px; } }
 
