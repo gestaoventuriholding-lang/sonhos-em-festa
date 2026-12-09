@@ -30,6 +30,7 @@ export function Depoimentos() {
           ))}
         </Trilho>
         <Setas trilho={trilho} nome="Depoimentos" />
+        <p className="depoimentos__lema">Sonhos em Festa entregando mais um sonho</p>
       </div>
     </section>
   )
