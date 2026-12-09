@@ -24,7 +24,7 @@ export function Passos() {
       <div className="titulo-secao revelar">
         <p className="rotulo">Passo a passo</p>
         <h2 id="passos-titulo">
-          Como <em>funciona</em>
+          Do planejamento <em>ao último brinde</em>
         </h2>
         <p>Do primeiro contato ao dia da festa, em um processo simples e próximo.</p>
       </div>

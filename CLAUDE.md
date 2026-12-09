@@ -1,6 +1,6 @@
 # CLAUDE.md — Site da Sonhos em Festa
 
-Landing page de uma página da Sonhos em Festa (Sandra Cássia, cerimonialista e celebrante em Uberlândia/MG). Objetivo: levar o visitante ao WhatsApp.
+Landing page de uma página da Sonhos em Festa (equipe liderada por Sandra Cássia, cerimonialista e celebrante, em Uberlândia/MG). Objetivo: levar o visitante ao WhatsApp.
 Idioma do projeto: português do Brasil. Comentários de código em português, sem acentos.
 
 Este repositório é **público**: não escrever aqui caminho de máquina, dado interno ou segredo. A ligação com o Ecossistema fica no `CLAUDE.local.md` (fora do Git).
@@ -48,7 +48,8 @@ Este repositório é **público**: não escrever aqui caminho de máquina, dado 
 
 - Os textos curtos de cada seção ficam no próprio componente; listas ficam em `content.ts`.
 - Perguntas frequentes existem em `content.ts` e no JSON-LD do `index.html`. Um teste falha se divergirem.
-- O JB Buffet Sonhos em Festas (de João Batista, marido da Sandra) tem telefone próprio, em `src/whatsapp.ts`.
+- O JB Buffet Sonhos em Festas (de João Batista) tem telefone próprio, em `src/whatsapp.ts`.
+- A empresa fala em "equipe" (pedido da cliente). A Sandra aparece pelo nome só onde é pessoal: liderança, celebrante, história e Instagram dela. Depoimentos não se alteram.
 - Só entra na galeria foto de evento realizado pela cliente.
 - Serviço sem foto não tem álbum em `src/portfolio.ts`: o cartão leva ao orçamento.
 - Telefone aparece em `src/whatsapp.ts` e no JSON-LD. Domínio aparece em `index.html`, `public/robots.txt` e `public/sitemap.xml`.
@@ -80,6 +81,10 @@ A galeria dos serviços é clara, com as fotos de mesmo tamanho em molduras de �
 
 Carrosséis: o item do meio fica centralizado, com degradê dos dois lados sem cobri-lo. No computador o primeiro e o último encostam na borda, sem vazio (pedido do usuário); no celular todos ficam no meio.
 
+O topo mostra a foto da equipe em moldura retangular com fio dourado e estrelas sutis nos cantos, sem legenda nem emblema em marca-d'água; o formato redondo foi testado e descartado (corta as pontas). A seção "No dia da festa" repete a moldura com a segunda foto da equipe e o emblema atrás.
+
+Bordões da empresa (dados pela cliente): "Transformando sonhos em eventos inesquecíveis!" no rótulo do topo, "Você sonha, nós realizamos" no contato, "Do planejamento ao último brinde" nos passos, a frase de serviços em "O que fazemos" e "Sonhos em Festa entregando mais um sonho" sob os depoimentos. Não trocar por texto inventado. A seção Sandra Cássia usa a foto em pé `sandra`.
+
 Os números não têm caixa: linha fina com traço sobre cada um (escolha do usuário).
 
 Cartões com foto usam `.cartao`: sem cor até o hover ou foco só em aparelho com mouse (sempre colorida no celular e tablet), zoom, seta que gira quando há link e `TituloRolante`. Modelo escolhido pelo usuário; não colocar botão dentro deles.
@@ -106,6 +111,6 @@ Antes de criar ou alterar algo visual, carregar a skill `design-10-detalhes`, se
 
 ## Pendências conhecidas
 
-- Foto do topo em baixa resolução (338×900); falta o original.
+- `sandra-recorte` e `sandra-retrato` não são mais usados; ficam para reverter.
 - Cartões de Bodas e Formaturas só com fotos de decoração.
 - `public/assets/logo.png` não é usado pela página.

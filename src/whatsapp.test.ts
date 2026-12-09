@@ -53,7 +53,7 @@ describe('montarOrcamento', () => {
     const link = linkDe(pedido)
     // Assert
     expect(link).toMatch(/^https:\/\/wa\.me\/5534998880748\?text=/)
-    expect(textoDe(pedido)).toBe('Olá, Sandra! Meu nome é Ana.\nGostaria de um orçamento para: Casamento.\nData prevista: a definir.')
+    expect(textoDe(pedido)).toBe('Olá! Meu nome é Ana.\nGostaria de um orçamento para: Casamento.\nData prevista: a definir.')
   })
 
   it('montarOrcamento_todosOsCampos_formataDataECodificaTexto', () => {

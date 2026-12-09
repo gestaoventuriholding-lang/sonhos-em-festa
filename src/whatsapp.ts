@@ -30,7 +30,7 @@ export function montarOrcamento(pedido: PedidoDeOrcamento, hoje = dataDeHoje()):
 
   const data = pedido.data ? pedido.data.split('-').reverse().join('/') : 'a definir'
   const linhas = [
-    `Olá, Sandra! Meu nome é ${nome}.`,
+    `Olá! Meu nome é ${nome}.`,
     `Gostaria de um orçamento para: ${pedido.tipo}.`,
     `Data prevista: ${data}.`,
     pedido.whatsapp ? `Meu WhatsApp: ${pedido.whatsapp}.` : '',

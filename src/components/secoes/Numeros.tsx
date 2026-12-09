@@ -52,7 +52,8 @@ export function Numeros() {
         <h2 id="numeros-titulo">
           Cerimonial, decoração <em>e celebrante, juntos</em>
         </h2>
-        <p>Há mais de 15 anos em Uberlândia, a Sandra cuida do roteiro, da equipe e dos fornecedores para que a família aproveite a própria festa.</p>
+        <p>Há mais de 15 anos em Uberlândia, a nossa equipe cuida do roteiro, dos fornecedores e dos bastidores para que a família aproveite a própria festa.</p>
+        <p className="lema">Assessoria, Cerimonial, Celebração, Decoração e Buffet, para momentos únicos e especiais</p>
       </div>
       <ul className="numeros__grade">
         {numeros.map((n, i) => (
