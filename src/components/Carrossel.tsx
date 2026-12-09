@@ -19,9 +19,10 @@ export function Setas({ trilho, nome }: { trilho: RefObject<HTMLDivElement | nul
   }, [trilho])
 
   const rolar = (direcao: 1 | -1) => {
-    const primeiro = trilho.current?.firstElementChild
-    if (!primeiro) return
-    const passo = primeiro.getBoundingClientRect().width + 18
+    const [primeiro, segundo] = (trilho.current?.children ?? []) as HTMLCollectionOf<HTMLElement>
+    if (!segundo) return
+    // distancia entre dois itens: largura mais o espaco, que muda com a tela
+    const passo = segundo.offsetLeft - primeiro.offsetLeft
     const reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches
     trilho.current?.scrollBy({ left: passo * direcao, behavior: reduzido ? 'auto' : 'smooth' })
   }
@@ -46,7 +47,8 @@ interface TrilhoProps {
   children: ReactNode
 }
 
-const FADE = '56px'
+// largura do fade: o CSS reduz no celular, para nao passar por cima do item
+const FADE = 'var(--fade, 56px)'
 
 export function Trilho({ ref, id, className, rotulo, children }: TrilhoProps) {
   // o fade aparece so no lado em que ainda ha conteudo escondido
