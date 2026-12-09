@@ -36,6 +36,8 @@ Este repositório é **público**: não escrever aqui caminho de máquina, dado 
 | `src/components/secoes/` | Uma seção por arquivo; a ordem é montada em `src/App.tsx` |
 | `src/components/` | Topo, rodapé, carrossel, barra de progresso, WhatsApp flutuante |
 | `src/imagens.ts` | Fotos em WebP e seus tamanhos. Testado |
+| `src/portfolio.ts` | Fotos da galeria de cada serviço, aberta em `#portfolio-nome` |
+| `src/mosaico.ts`, `src/components/Mosaico.tsx`, `Portfolio.tsx` | Galeria em tela cheia: mosaico sem fim, grade e foto ampliada. Contas testadas |
 | `src/components/Icone.tsx` | Todos os ícones do site |
 | `src/useRevelar.ts` | Animação de entrada (`.revelar` → `.visivel`) |
 | `src/entry-server.tsx`, `scripts/prerender.mjs` | Pré-renderização: o texto da página sai no HTML do build |
@@ -48,6 +50,7 @@ Este repositório é **público**: não escrever aqui caminho de máquina, dado 
 - Perguntas frequentes existem em `content.ts` e no JSON-LD do `index.html`. Um teste falha se divergirem.
 - O JB Buffet Sonhos em Festas (de João Batista, marido da Sandra) tem telefone próprio, em `src/whatsapp.ts`.
 - Só entra na galeria foto de evento realizado pela cliente.
+- Serviço sem foto não tem álbum em `src/portfolio.ts`: o cartão leva ao orçamento.
 - Telefone aparece em `src/whatsapp.ts` e no JSON-LD. Domínio aparece em `index.html`, `public/robots.txt` e `public/sitemap.xml`.
 - A página é pré-renderizada: nada de `window` ou `document` fora de `useEffect` e de manipuladores de evento.
 - Não inventar depoimento, número, foto ou promessa. O que não veio da cliente não entra.
@@ -72,6 +75,8 @@ Todo título de seção tem antes um `<p className="rotulo">` (traço e caixa al
 Título de seção usa `.titulo-secao`: texto embaixo do título, alinhado à esquerda; não voltar às duas colunas.
 
 Títulos sem ponto final (interrogação permanece). Botões com cantos de `--raio-botao`, sem pílula nem disco na seta: `.btn--claro` sobre escuro, `.btn--cheio` e contornos sobre claro. Usam as variantes `.btn` de `src/App.css` e ícones de `Icone.tsx`; não usar caractere de texto como ícone.
+
+A galeria dos serviços é clara, com as fotos de mesmo tamanho em molduras de álbum (`Moldura.tsx`): fio dourado, leve inclinação, coração embaixo e losango entre elas (escolha do usuário).
 
 Os números não têm caixa: linha fina com traço sobre cada um (escolha do usuário).
 
