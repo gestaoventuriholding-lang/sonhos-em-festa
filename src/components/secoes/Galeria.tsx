@@ -20,7 +20,7 @@ export function Galeria() {
       <Trilho ref={trilho} id="trilho-galeria" className="trilho trilho--fotos revelar" rotulo="Fotos de celebrações">
         {fotos.map((f) => (
           <figure key={f.src} className="foto cartao">
-            <img {...imagemDeCartao(f.src, 560, '(max-width: 900px) 72vw, 33vw')} alt={f.alt} loading="lazy" />
+            <img {...imagemDeCartao(f.src, 560, '(max-width: 900px) 74vw, 36vw')} alt={f.alt} loading="lazy" />
             <figcaption className="cartao__corpo">
               <div className="cartao__texto">
                 <strong>
