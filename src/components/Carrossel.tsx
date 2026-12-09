@@ -1,4 +1,5 @@
 import { useEffect, useState, type ReactNode, type RefObject } from 'react'
+import { proximaParada } from '../carrossel.ts'
 import { Icone } from './Icone.tsx'
 
 export function Setas({ trilho, nome }: { trilho: RefObject<HTMLDivElement | null>; nome: string }) {
@@ -19,12 +20,18 @@ export function Setas({ trilho, nome }: { trilho: RefObject<HTMLDivElement | nul
   }, [trilho])
 
   const rolar = (direcao: 1 | -1) => {
-    const [primeiro, segundo] = (trilho.current?.children ?? []) as HTMLCollectionOf<HTMLElement>
-    if (!segundo) return
-    // distancia entre dois itens: largura mais o espaco, que muda com a tela
-    const passo = segundo.offsetLeft - primeiro.offsetLeft
+    const el = trilho.current
+    if (!el) return
+    // onde cada item para: no meio, limitado pelas pontas do trilho
+    const area = el.getBoundingClientRect()
+    const maximo = el.scrollWidth - el.clientWidth
+    const paradas = Array.from(el.children, (item) => {
+      const caixa = item.getBoundingClientRect()
+      const centro = el.scrollLeft + caixa.left + caixa.width / 2 - (area.left + area.width / 2)
+      return Math.min(maximo, Math.max(0, centro))
+    })
     const reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches
-    trilho.current?.scrollBy({ left: passo * direcao, behavior: reduzido ? 'auto' : 'smooth' })
+    el.scrollTo({ left: proximaParada(paradas, el.scrollLeft, direcao), behavior: reduzido ? 'auto' : 'smooth' })
   }
   return (
     <div className="setas">

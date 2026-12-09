@@ -78,6 +78,8 @@ Títulos sem ponto final (interrogação permanece). Botões com cantos de `--ra
 
 A galeria dos serviços é clara, com as fotos de mesmo tamanho em molduras de álbum (`Moldura.tsx`): fio dourado, leve inclinação, coração embaixo e losango entre elas (escolha do usuário).
 
+Carrosséis: o item do meio fica centralizado, com degradê dos dois lados sem cobri-lo. No computador o primeiro e o último encostam na borda, sem vazio (pedido do usuário); no celular todos ficam no meio.
+
 Os números não têm caixa: linha fina com traço sobre cada um (escolha do usuário).
 
 Cartões com foto usam `.cartao`: sem cor até o hover ou foco só em aparelho com mouse (sempre colorida no celular e tablet), zoom, seta que gira quando há link e `TituloRolante`. Modelo escolhido pelo usuário; não colocar botão dentro deles.
