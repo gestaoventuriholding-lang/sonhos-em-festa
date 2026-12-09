@@ -50,9 +50,9 @@ export function Contato() {
         <div className="contato__info">
           <p className="rotulo">Orçamento</p>
           <h2>
-            Vamos conversar sobre <em>a sua data?</em>
+            Você sonha, <em>nós realizamos</em>
           </h2>
-          <p>Envie a data e o tipo de celebração. A Sandra responde com a disponibilidade e uma proposta de atendimento.</p>
+          <p>Envie a data e o tipo de celebração. A equipe responde com a disponibilidade e uma proposta de atendimento.</p>
           <p className="contato__mini">
             Instagram <LinkExterno href={instagram.empresa.link}>{instagram.empresa.usuario}</LinkExterno> · Uberlândia e região
           </p>

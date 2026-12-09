@@ -15,14 +15,14 @@ export const menu = [
   { href: '#contato', texto: 'Contato' },
 ]
 
-export const tiposDeEvento = ['Casamentos', 'Bodas', '15 anos', 'Formaturas']
+export const tiposDeEvento = ['Casamentos', 'Bodas', '15 anos', 'Formaturas', 'Eventos corporativos']
 
 export const opcoesDoFormulario = ['Casamento', 'Bodas', '15 anos', 'Formatura', 'Outro']
 
 export const numeros: { valor: number; contar?: boolean; mais?: boolean; legenda: string }[] = [
   { valor: 15, contar: true, mais: true, legenda: 'anos de cerimonial' },
   { valor: 5000, contar: true, mais: true, legenda: 'sonhos realizados' },
-  { valor: 4, legenda: 'tipos de celebração' },
+  { valor: 5, legenda: 'tipos de celebração' },
   { valor: 3, legenda: 'frentes: assessoria, cerimonial e decoração' },
 ]
 
@@ -34,7 +34,7 @@ export const servicos: { titulo: string; texto: string; foto: NomeDeImagem; alt:
 ]
 
 export const passos = [
-  { icone: 'conversa', titulo: 'Fale com a Sandra', texto: 'Conte a data, o tipo de evento, o número de convidados e o local.' },
+  { icone: 'conversa', titulo: 'Fale com a equipe', texto: 'Conte a data, o tipo de evento, o número de convidados e o local.' },
   { icone: 'proposta', titulo: 'Receba a proposta', texto: 'A resposta vem com a disponibilidade da data e a proposta de atendimento.' },
   { icone: 'agenda', titulo: 'Planejem juntos', texto: 'Roteiro do dia, cronograma, equipe e fornecedores alinhados antes da festa.' },
   { icone: 'coracao', titulo: 'Aproveitem o dia', texto: 'A equipe cuida dos bastidores e conduz tudo para vocês viverem o momento.' },
@@ -90,5 +90,5 @@ export const perguntas = [
   { pergunta: 'O que está incluso na assessoria e no cerimonial?', resposta: 'O acompanhamento desde a primeira conversa, a montagem do roteiro do dia, a coordenação da equipe e dos fornecedores e a condução de tudo no dia do evento. A decoração pode ser incluída no pacote.' },
   { pergunta: 'A Sandra pode ser a celebrante do casamento?', resposta: 'Sim. Além do cerimonial, a Sandra atua como celebrante. Ela escreve a cerimônia a partir das conversas com o casal e conduz tudo no tom que faz sentido para a família.' },
   { pergunta: 'Que tipos de evento vocês fazem?', resposta: 'Casamentos, bodas, festas de 15 anos e formaturas. Se a sua celebração for de outro tipo, fale com a gente.' },
-  { pergunta: 'Como peço um orçamento?', resposta: 'Preencha o formulário logo abaixo ou chame no WhatsApp. Conte a data, o tipo de evento, o número de convidados e o local, que a Sandra responde com a disponibilidade e uma proposta.' },
+  { pergunta: 'Como peço um orçamento?', resposta: 'Preencha o formulário logo abaixo ou chame no WhatsApp. Conte a data, o tipo de evento, o número de convidados e o local, que a equipe responde com a disponibilidade e uma proposta.' },
 ]

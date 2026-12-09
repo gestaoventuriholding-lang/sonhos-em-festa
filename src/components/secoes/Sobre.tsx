@@ -13,7 +13,7 @@ export function Sobre() {
   return (
     <section className="sobre container" id="sobre">
       <figure className="sobre__foto revelar">
-        <img {...imagem('sandra-retrato', '(max-width: 900px) 90vw, 36vw')} alt="Retrato de Sandra Cássia, cerimonialista e celebrante, com as mãos entrelaçadas sob o queixo" loading="lazy" />
+        <img {...imagem('sandra', '(max-width: 900px) 90vw, 36vw')} alt="Sandra Cássia, cerimonialista e celebrante, em pé, de braços cruzados e sorrindo, diante de um painel de luz" loading="lazy" />
       </figure>
       <div className="sobre__texto revelar" style={atraso(1)}>
         <p className="rotulo">A cerimonialista</p>

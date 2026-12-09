@@ -21,7 +21,7 @@ export function Comparativo() {
                 <del>{sem}</del>
               </p>
               <p className="mudancas__com">
-                <span className="so-leitor">Com a Sandra: </span>
+                <span className="so-leitor">Com a equipe: </span>
                 {com}
               </p>
             </li>
