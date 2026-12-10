@@ -13,7 +13,7 @@ Este repositório é **público**: não escrever aqui caminho de máquina, dado 
 | Estilo | CSS puro com variáveis: `src/index.css` (tokens e base), `src/App.css` (componentes). Sem Tailwind, sem CSS-in-JS |
 | Dependências de execução | `react`, `react-dom` e as fontes `@fontsource-variable/*`. Outra dependência: perguntar antes |
 | Qualidade | `oxlint`, `vitest`, CI em PR para `main` |
-| Hospedagem | Vercel (`vercel.json`), `https://sonhos-em-festa-chi.vercel.app` |
+| Hospedagem | Cloudflare Pages (build `npm run build`, saída `dist`), `https://sonhosemfestas.com.br`; `www` redireciona para o domínio sem www. O `vercel.json` fica até a Vercel ser desligada |
 | Node | versão em `.nvmrc` |
 
 ## Comandos
