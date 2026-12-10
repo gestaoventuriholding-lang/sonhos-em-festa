@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sonhos-em-festa-chi.vercel.app/sitemap.xml
+Sitemap: https://sonhosemfestas.com.br/sitemap.xml
