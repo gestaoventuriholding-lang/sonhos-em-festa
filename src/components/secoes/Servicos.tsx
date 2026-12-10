@@ -22,7 +22,7 @@ export function Servicos() {
           return (
             <article key={s.titulo} className="servico cartao revelar" style={atraso(i)}>
               <div className={`servico__foto servico__foto--${s.variante}`}>
-                <img {...imagemDeCartao(s.foto, 600, '(max-width: 640px) 100vw, (max-width: 900px) 50vw, 25vw')} alt={s.alt} loading="lazy" />
+                <img {...imagemDeCartao(s.foto, 600, '(max-width: 640px) 100vw, (max-width: 900px) 50vw, 33vw')} alt={s.alt} loading="lazy" />
               </div>
               <a href={album ? enderecoDoAlbum(album) : '#contato'} className="cartao__corpo">
                 <Seta />

@@ -112,5 +112,5 @@ Antes de criar ou alterar algo visual, carregar a skill `design-10-detalhes`, se
 ## Pendências conhecidas
 
 - `sandra-recorte` e `sandra-retrato` não são mais usados; ficam para reverter.
-- Cartões de Bodas e Formaturas só com fotos de decoração.
+- Cartão de Bodas só com foto de decoração. Os cartões de serviço são só os que têm álbum (Formaturas saiu; `servico-formatura` fica sem uso até haver fotos).
 - `public/assets/logo.png` não é usado pela página.

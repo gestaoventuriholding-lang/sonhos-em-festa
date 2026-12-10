@@ -299,7 +299,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
 
 
 /* Serviços: foto com texto */
-.servicos__grade { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.servicos__grade { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .servico { position: relative; height: 500px; margin: 0; border-radius: 22px; overflow: hidden; background: var(--cacau); }
 .servico__foto { position: absolute; inset: 0; }
 .servico__foto img { width: 100%; height: 100%; object-fit: cover; }
@@ -373,6 +373,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .trilho:focus-visi
 
 @media (max-width: 900px) {
   .servicos__grade { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .servico:last-child { grid-column: 1 / -1; }
   /* tela estreita: um item por vez, com sobra tambem nas pontas para todos
      ficarem no meio, e o fade ocupa toda ela */
   .trilho { gap: 12px; grid-auto-columns: 100%; padding-inline: var(--sobra); --fade: var(--sobra); }

@@ -30,7 +30,6 @@ export const servicos: { titulo: string; texto: string; foto: NomeDeImagem; alt:
   { titulo: 'Casamentos', texto: 'Assessoria completa e cerimonial do início ao fim.', foto: 'noiva', alt: 'Noiva com véu ao vento diante de arco de rosas brancas e azuis', variante: 'noiva' },
   { titulo: 'Bodas', texto: 'Renovação de votos para casais e suas famílias.', foto: 'servico-bodas', alt: 'Arranjo de lírios brancos sobre a mesa', variante: 'bodas' },
   { titulo: '15 anos', texto: 'A festa da debutante com a família tranquila.', foto: 'debutante', alt: 'Sandra Cássia com a debutante de coroa e vestido rosa, foto de Henry Cruz', variante: 'debutante' },
-  { titulo: 'Formaturas', texto: 'Cerimônia e festa com cronograma bem amarrado.', foto: 'servico-formatura', alt: 'Mesa decorada com copos-de-leite e bolo', variante: 'formatura' },
 ]
 
 export const passos = [
